@@ -8,69 +8,29 @@ $setmulti(__saved_genre,%__temp_genre%)
 $noop(Can use copymerge to merge original here but - Needs Picard 3)
 
 # Decade Genres
-$if($or($inmulti(%__saved_genre%,1960s),
-        $in(%_dirname%,1960s)),
+$if($or($inmulti(%__saved_genre%,1960s),$in(%_dirname%,1960s)),
     $setmulti(genre,%genre%; 1960s))
 
-$if($or($inmulti(%__saved_genre%,1970s),
-        $in(%_dirname%,1970s)),
+$if($or($inmulti(%__saved_genre%,1970s),$in(%_dirname%,1970s)),
     $setmulti(genre,%genre%; 1970s))
 
-$if($or($inmulti(%__saved_genre%,1980s),
-        $in(%_dirname%,1980s)),
+$if($or($inmulti(%__saved_genre%,1980s),$in(%_dirname%,1980s)),
     $setmulti(genre,%genre%; 1980s))
 
-$if($or($inmulti(%__saved_genre%,1990s),
-        $in(%_dirname%,1990s)),
+$if($or($inmulti(%__saved_genre%,1990s),$in(%_dirname%,1990s)),
     $setmulti(genre,%genre%; 1990s))
 
-$if($or($inmulti(%__saved_genre%,2000s),
-        $in(%_dirname%,2000s)),
+$if($or($inmulti(%__saved_genre%,2000s),$in(%_dirname%,2000s)),
     $setmulti(genre,%genre%; 2000s))
 
-$if($or($inmulti(%__saved_genre%,2010+ post digital era),
-        $in(%_dirname%,2010+ Post-Digital Era)),
+$if($or($inmulti(%__saved_genre%,2010+ post digital era),$in(%_dirname%,2010+ Post-Digital Era)),
     $setmulti(genre,%genre%; 2010+ Post Digital Era))
 
-$if($or($inmulti(%__saved_genre%,2010+ post digital era pop),
-        $in(%_dirname%,2010+ Post-Digital Era Pop)),
+$if($or($inmulti(%__saved_genre%,2010+ post digital era pop),$in(%_dirname%,2010+ Post-Digital Era Pop)),
     $setmulti(genre,%genre%; 2010+ Post Digital Era))
 
 # CLASSICAL GENRES
-$if($or($inmulti(%__saved_genre%,classical),
-        $inmulti(%__saved_genre%,ballet),
-        $inmulti(%__saved_genre%,baroque),
-        $inmulti(%__saved_genre%,chamber music),
-        $inmulti(%__saved_genre%,choral),
-        $inmulti(%__saved_genre%,choral symphony),
-        $inmulti(%__saved_genre%,cinematic classical),
-        $inmulti(%__saved_genre%,classical period),
-        $inmulti(%__saved_genre%,concerto),
-        $inmulti(%__saved_genre%,contemporary classical),
-        $inmulti(%__saved_genre%,cello concerto),
-        $inmulti(%__saved_genre%,fantasia),
-        $inmulti(%__saved_genre%,gregorian chant),
-        $inmulti(%__saved_genre%,impressionism),
-        $inmulti(%__saved_genre%,medieval),
-        $inmulti(%__saved_genre%,minimalism),
-        $inmulti(%__saved_genre%,modern classical),
-        $inmulti(%__saved_genre%,modernism),
-        $inmulti(%__saved_genre%,neo-classical),
-        $inmulti(%__saved_genre%,neoclassical),$inmulti(%__saved_genre%,neoclassicism),
-        $inmulti(%__saved_genre%,opera),
-        $inmulti(%__saved_genre%,post-classical),
-        $inmulti(%__saved_genre%,post-minimalism),$inmulti(%__saved_genre%,postminimalism),
-        $inmulti(%__saved_genre%,renaissance),
-        $inmulti(%__saved_genre%,requiem),
-        $inmulti(%__saved_genre%,rhapsody),
-        $inmulti(%__saved_genre%,romantic classical),$inmulti(%__saved_genre%,romantic),
-        $inmulti(%__saved_genre%,sacred vocal music),
-        $inmulti(%__saved_genre%,score),$inmulti(%__saved_genre%,film score),
-        $inmulti(%__saved_genre%,string quartet),
-        $inmulti(%__saved_genre%,symphony),
-        $inmulti(%__saved_genre%,theme and variations),
-        $inmulti(%__saved_genre%,vocal),$inmulti(%__saved_genre%,vocal music),
-        $inmulti(%__saved_genre%,waltz)),
+$if($or($inmulti(%__saved_genre%,classical),$inmulti(%__saved_genre%,ballet),$inmulti(%__saved_genre%,baroque),$inmulti(%__saved_genre%,chamber music),$inmulti(%__saved_genre%,choral),$inmulti(%__saved_genre%,choral symphony),$inmulti(%__saved_genre%,cinematic classical),$inmulti(%__saved_genre%,classical period),$inmulti(%__saved_genre%,concerto),$inmulti(%__saved_genre%,contemporary classical),$inmulti(%__saved_genre%,cello concerto),$inmulti(%__saved_genre%,fantasia),$inmulti(%__saved_genre%,gregorian chant),$inmulti(%__saved_genre%,impressionism),$inmulti(%__saved_genre%,medieval),$inmulti(%__saved_genre%,minimalism),$inmulti(%__saved_genre%,modern classical),$inmulti(%__saved_genre%,modernism),$inmulti(%__saved_genre%,neo-classical),$inmulti(%__saved_genre%,neoclassical),$inmulti(%__saved_genre%,neoclassicism),$inmulti(%__saved_genre%,opera),$inmulti(%__saved_genre%,post-classical),$inmulti(%__saved_genre%,post-minimalism),$inmulti(%__saved_genre%,postminimalism),$inmulti(%__saved_genre%,renaissance),$inmulti(%__saved_genre%,requiem),$inmulti(%__saved_genre%,rhapsody),$inmulti(%__saved_genre%,romantic classical),$inmulti(%__saved_genre%,romantic),$inmulti(%__saved_genre%,sacred vocal music),$inmulti(%__saved_genre%,score),$inmulti(%__saved_genre%,film score),$inmulti(%__saved_genre%,string quartet),$inmulti(%__saved_genre%,symphony),$inmulti(%__saved_genre%,theme and variations),$inmulti(%__saved_genre%,vocal),$inmulti(%__saved_genre%,vocal music),$inmulti(%__saved_genre%,waltz)),
     $setmulti(genre,%genre%; Classical)
 
     $if($inmulti(%__saved_genre%,ballet),
@@ -106,7 +66,7 @@ $if($or($inmulti(%__saved_genre%,classical),
         $if($inmulti(%__saved_genre%,modern classical),
             $setmulti(genre,%genre%; Modern Classical))
 
-        $if($or($inmulti(%__saved_genre%,post-classical), $inmulti(%__saved_genre%,neo-classical)),
+        $if($or($inmulti(%__saved_genre%,post-classical),$inmulti(%__saved_genre%,neo-classical)),
             $setmulti(genre,%genre%; Post-Classical))
     )
 
@@ -182,13 +142,7 @@ $if($inmulti(%__saved_genre%,orchestral),
 
 
 # BLUES GENRES
-$if($or($inmulti(%__saved_genre%,blues),
-        $inmulti(%__saved_genre%,blues rock),
-        $inmulti(%__saved_genre%,british blues),
-        $inmulti(%__saved_genre%,british rhythm & blues),
-        $inmulti(%__saved_genre%,electric blues),
-        $inmulti(%__saved_genre%,rhythm & blues),
-        $inmulti(%__saved_genre%,soul blues)),
+$if($or($inmulti(%__saved_genre%,blues),$inmulti(%__saved_genre%,blues rock),$inmulti(%__saved_genre%,british blues),$inmulti(%__saved_genre%,british rhythm & blues),$inmulti(%__saved_genre%,electric blues),$inmulti(%__saved_genre%,rhythm & blues),$inmulti(%__saved_genre%,soul blues)),
     $setmulti(genre,%genre%; Blues)
 
     $if($inmulti(%__saved_genre%,blues rock),
@@ -227,11 +181,7 @@ $if($or($inmulti(%__saved_genre%,bristol sound),$inmulti(%__saved_genre%,bristol
 $if($inmulti(%__saved_genre%,chillwave),
     $setmulti(genre,%genre%; Chillwave))
 
-$if($or($inmulti(%__saved_genre%,downtempo),
-        $inmulti(%__saved_genre%,chilled electronica),
-        $inmulti(%__saved_genre%,dub),
-        $inmulti(%__saved_genre%,folktronica),
-        $inmulti(%__saved_genre%,trip hop)),
+$if($or($inmulti(%__saved_genre%,downtempo),$inmulti(%__saved_genre%,chilled electronica),$inmulti(%__saved_genre%,dub),$inmulti(%__saved_genre%,folktronica),$inmulti(%__saved_genre%,trip hop)),
     $setmulti(genre,%genre%; Downtempo)
 
     $if($inmulti(%__saved_genre%,dub),
@@ -262,10 +212,7 @@ $if($inmulti(%__saved_genre%,synthwave),
 
 
 # COUNTRY GENRES
-$if($or($inmulti(%__saved_genre%,country),
-        $inmulti(%__saved_genre%,country blues),
-        $inmulti(%__saved_genre%,country pop),
-        $inmulti(%__saved_genre%,country rock)),
+$if($or($inmulti(%__saved_genre%,country),$inmulti(%__saved_genre%,country blues),$inmulti(%__saved_genre%,country pop),$inmulti(%__saved_genre%,country rock)),
     $setmulti(genre,%genre%; Country)
 
     $if($inmulti(%__saved_genre%,country blues),
@@ -287,11 +234,7 @@ $if($inmulti(%__saved_genre%,alternative country),
 
 # DRUM & BASS GENRES
 # These Don't Parent with EDM Consistently so are Isolated
-$if($or($inmulti(%__saved_genre%,drum & bass),
-        $inmulti(%__saved_genre%,drum n bass),
-        $inmulti(%__saved_genre%,atmospheric drum & bass),
-        $inmulti(%__saved_genre%,jungle),
-        $in(%_dirname%,Drum & Bass)),
+$if($or($inmulti(%__saved_genre%,drum & bass),$inmulti(%__saved_genre%,drum n bass),$inmulti(%__saved_genre%,atmospheric drum & bass),$inmulti(%__saved_genre%,jungle),$in(%_dirname%,Drum & Bass)),
     $setmulti(genre,%genre%; Drum & Bass)
 
     $if($inmulti(%__saved_genre%,atmospheric drum & bass),
@@ -303,42 +246,17 @@ $if($or($inmulti(%__saved_genre%,drum & bass),
 
 # ELECTRONIC + EDM GENRES
 # EDM is considered a parent Genre to all Electronic Dance Music
-$if($or($inmulti(%__saved_genre%,electronic),
-        $inmulti(%__saved_genre%,electronica),
-        $inmulti(%__saved_genre%,chilled electronica)),
+$if($or($inmulti(%__saved_genre%,electronic),$inmulti(%__saved_genre%,electronica),$inmulti(%__saved_genre%,chilled electronica)),
     $setmulti(genre,%genre%; Electronic))
 
-$if($or($inmulti(%__saved_genre%,dj electronica)
-        $inmulti(%__saved_genre%,dubstep),
-        $inmulti(%__saved_genre%,edm),
-        $inmulti(%__saved_genre%,house),
-        $inmulti(%__saved_genre%,deep house),
-        $inmulti(%__saved_genre%,electro house),
-        $inmulti(%__saved_genre%,epic house),
-        $inmulti(%__saved_genre%,euro house),
-        $inmulti(%__saved_genre%,french house),
-        $inmulti(%__saved_genre%,progressive house),
-        $inmulti(%__saved_genre%,industrial),
-        $inmulti(%__saved_genre%,techno),
-        $inmulti(%__saved_genre%,hard techno),
-        $inmulti(%__saved_genre%,trance),
-        $inmulti(%__saved_genre%,goa trance),
-        $inmulti(%__saved_genre%,hard trance),
-        $inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),
-        $inmulti(%__saved_genre%,progressive trance)),
-    $setmulti(genre,%genre%; EDM))
+$if($or($inmulti(%__saved_genre%,dj electronica),$inmulti(%__saved_genre%,dubstep),$inmulti(%__saved_genre%,edm),$inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house),$inmulti(%__saved_genre%,industrial),$inmulti(%__saved_genre%,techno),$inmulti(%__saved_genre%,hard techno),$inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive trance)),
+    $setmulti(genre,%genre%; EDM)
     $setmulti(genre,%genre%; Electronic)
 
     $if($inmulti(%__saved_genre%,dubstep),
         $setmulti(genre,%genre%; Dubstep))
 
-    $if($or($inmulti(%__saved_genre%,house),
-            $inmulti(%__saved_genre%,deep house),
-            $inmulti(%__saved_genre%,electro house),
-            $inmulti(%__saved_genre%,epic house),
-            $inmulti(%__saved_genre%,euro house),
-            $inmulti(%__saved_genre%,french house),
-            $inmulti(%__saved_genre%,progressive house)),
+    $if($or($inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house)),
         $setmulti(genre,%genre%; House)
 
         $if($inmulti(%__saved_genre%,deep house),
@@ -350,8 +268,7 @@ $if($or($inmulti(%__saved_genre%,dj electronica)
         $if($inmulti(%__saved_genre%,epic house),
             $setmulti(genre,%genre%; Epic House))
 
-        $if($or($inmulti(%__saved_genre%,euro house),
-                $inmulti(%__saved_genre%,french house)),
+        $if($or($inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house)),
             $setmulti(genre,%genre%; Euro House))
 
         $if($inmulti(%__saved_genre%,progressive house),
@@ -361,19 +278,14 @@ $if($or($inmulti(%__saved_genre%,dj electronica)
     $if($inmulti(%__saved_genre%,industrial),
         $setmulti(genre,%genre%; Industrial))
 
-    $if($or($inmulti(%__saved_genre%,techno),
-            $inmulti(%__saved_genre%,hard techno)),
+    $if($or($inmulti(%__saved_genre%,techno),$inmulti(%__saved_genre%,hard techno)),
         $setmulti(genre,%genre%; Techno)
         
         $if($inmulti(%__saved_genre%,hard techno),
             $setmulti(genre,%genre%; Hard Techno))
     )
 
-    $if($or($inmulti(%__saved_genre%,trance),
-            $inmulti(%__saved_genre%,goa trance),
-            $inmulti(%__saved_genre%,hard trance),
-            $inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),
-            $inmulti(%__saved_genre%,progressive trance)),
+    $if($or($inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive trance)),
         $setmulti(genre,%genre%; Trance)
     
         $if($inmulti(%__saved_genre%,goa trance),
@@ -388,6 +300,7 @@ $if($or($inmulti(%__saved_genre%,dj electronica)
         $if($inmulti(%__saved_genre%,progressive trance),
             $setmulti(genre,%genre%; Progressive Trance))
 )
+)
 
 # Add Adjacent Genres
 $if($inmulti(%__saved_genre%,alternative dance),
@@ -395,11 +308,7 @@ $if($inmulti(%__saved_genre%,alternative dance),
 
 
 # FUNK GENRES
-$if($or($inmulti(%__saved_genre%,funk),
-        $inmulti(%__saved_genre%,funk rock),
-        $inmulti(%__saved_genre%,jazz funk),$inmulti(%__saved_genre%,jazz-funk)
-        $inmulti(%__saved_genre%,p-funk),
-        $inmulti(%__saved_genre%,minneapolis sound)),
+$if($or($inmulti(%__saved_genre%,funk),$inmulti(%__saved_genre%,funk rock),$inmulti(%__saved_genre%,jazz funk),$inmulti(%__saved_genre%,jazz-funk),$inmulti(%__saved_genre%,p-funk),$inmulti(%__saved_genre%,minneapolis sound)),
     $setmulti(genre,%genre%; Funk)
 
     $if($inmulti(%__saved_genre%,funk rock),
@@ -423,11 +332,7 @@ $if($inmulti(%__saved_genre%,disco),
 
 
 # FOLK GENRES
-$if($or($inmulti(%__saved_genre%,folk),
-        $inmulti(%__saved_genre%,chamber folk),
-        $inmulti(%__saved_genre%,contemporary folk),
-        $inmulti(%__saved_genre%,indie folk),
-        $inmulti(%__saved_genre%,progressive folk)),
+$if($or($inmulti(%__saved_genre%,folk),$inmulti(%__saved_genre%,chamber folk),$inmulti(%__saved_genre%,contemporary folk),$inmulti(%__saved_genre%,indie folk),$inmulti(%__saved_genre%,progressive folk)),
     $setmulti(genre,%genre%; Folk)
 
     $if($inmulti(%__saved_genre%,chamber folk),
@@ -458,13 +363,7 @@ $if($or($inmulti(%__saved_genre%,singer songwriter),$inmulti(%__saved_genre%,sin
 
 
 # HIP HOP GENRES
-$if($or($inmulti(%__saved_genre%,hip hop),
-        $inmulti(%__saved_genre%,alternative hip hop),
-        $inmulti(%__saved_genre%,comedy hip hop),
-        $inmulti(%__saved_genre%,new jack swing),
-        $inmulti(%__saved_genre%,pop rap),
-        $inmulti(%__saved_genre%,rap),
-        $inmulti(%__saved_genre%,turntablism)),
+$if($or($inmulti(%__saved_genre%,hip hop),$inmulti(%__saved_genre%,alternative hip hop),$inmulti(%__saved_genre%,comedy hip hop),$inmulti(%__saved_genre%,new jack swing),$inmulti(%__saved_genre%,pop rap),$inmulti(%__saved_genre%,rap),$inmulti(%__saved_genre%,turntablism)),
     $setmulti(genre,%genre%; Hip Hop)
 
     $if($inmulti(%__saved_genre%,alternative hip hop),
@@ -489,22 +388,13 @@ $if($or($inmulti(%__saved_genre%,hip hop),
 
 
 # JAZZ GENRES
-$if($or($inmulti(%__saved_genre%,jazz),
-        $inmulti(%__saved_genre%,acid jazz),
-        $inmulti(%__saved_genre%,afro-cuban jazz),$inmulti(%__saved_genre%,afro cuban jazz),$inmulti(%__saved_genre%,cuban jazz),
-        $inmulti(%__saved_genre%,avant-garde jazz),
-        $inmulti(%__saved_genre%,jazzstep),
-        $inmulti(%__saved_genre%,orchestral jazz),
-        $inmulti(%__saved_genre%,soul jazz),
-        $inmulti(%__saved_genre%,swing)),
+$if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmulti(%__saved_genre%,afro-cuban jazz),$inmulti(%__saved_genre%,afro cuban jazz),$inmulti(%__saved_genre%,cuban jazz),$inmulti(%__saved_genre%,avant-garde jazz),$inmulti(%__saved_genre%,jazzstep),$inmulti(%__saved_genre%,orchestral jazz),$inmulti(%__saved_genre%,soul jazz),$inmulti(%__saved_genre%,swing)),
     $setmulti(genre,%genre%; Jazz)
 
     $if($inmulti(%__saved_genre%,acid jazz),
         $setmulti(genre,%genre%; Acid Jazz))
 
-    $if($or($inmulti(%__saved_genre%,afro-cuban jazz),
-            $inmulti(%__saved_genre%,afro cuban jazz),
-            $inmulti(%__saved_genre%,cuban jazz)),
+    $if($or($inmulti(%__saved_genre%,afro-cuban jazz),$inmulti(%__saved_genre%,afro cuban jazz),$inmulti(%__saved_genre%,cuban jazz)),
         $setmulti(genre,%genre%; Afro-Cuban Jazz)
         $setmulti(genre,%genre%; World)
     )
@@ -536,26 +426,7 @@ $if($or($inmulti(%__saved_genre%,nu jazz),$inmulti(%__saved_genre%,nu-jazz),$inm
 
 
 # POP GENRES
-$if($or($inmulti(%__saved_genre%,pop),
-        $inmulti(%__saved_genre%,alternative pop),
-        $inmulti(%__saved_genre%,art pop),
-        $inmulti(%__saved_genre%,bedroom pop),
-        $inmulti(%__saved_genre%,chamber pop),
-        $inmulti(%__saved_genre%,dance pop),
-        $inmulti(%__saved_genre%,dark pop),
-        $inmulti(%__saved_genre%,electropop),
-        $inmulti(%__saved_genre%,folk pop),
-        $inmulti(%__saved_genre%,indie pop),
-        $inmulti(%__saved_genre%,jazz pop),
-        $inmulti(%__saved_genre%,la pop),
-        $inmulti(%__saved_genre%,psychedelic pop),
-        $inmulti(%__saved_genre%,new romantic),
-        $inmulti(%__saved_genre%,progressive pop),
-        $inmulti(%__saved_genre%,retro pop),
-        $inmulti(%__saved_genre%,shiver pop),
-        $inmulti(%__saved_genre%,synth-pop),
-        $inmulti(%__saved_genre%,synth pop),
-        $inmulti(%__saved_genre%,synthpop)),
+$if($or($inmulti(%__saved_genre%,pop),$inmulti(%__saved_genre%,alternative pop),$inmulti(%__saved_genre%,art pop),$inmulti(%__saved_genre%,bedroom pop),$inmulti(%__saved_genre%,chamber pop),$inmulti(%__saved_genre%,dance pop),$inmulti(%__saved_genre%,dark pop),$inmulti(%__saved_genre%,electropop),$inmulti(%__saved_genre%,folk pop),$inmulti(%__saved_genre%,indie pop),$inmulti(%__saved_genre%,jazz pop),$inmulti(%__saved_genre%,la pop),$inmulti(%__saved_genre%,psychedelic pop),$inmulti(%__saved_genre%,new romantic),$inmulti(%__saved_genre%,progressive pop),$inmulti(%__saved_genre%,retro pop),$inmulti(%__saved_genre%,shiver pop),$inmulti(%__saved_genre%,synth-pop),$inmulti(%__saved_genre%,synth pop),$inmulti(%__saved_genre%,synthpop)),
     $setmulti(genre,%genre%; Pop)
 
     $if($inmulti(%__saved_genre%,alternative pop),
@@ -619,8 +490,7 @@ $if($inmulti(%__saved_genre%,ballad),
 $if($inmulti(%__saved_genre%,britpop),
     $setmulti(genre,%genre%; Britpop))
 
-$if($or($inmulti(%__saved_genre%,j pop),$inmulti(%__saved_genre%,j-pop),
-        $inmulti(%__saved_genre%,k pop),$inmulti(%__saved_genre%,k-pop)),
+$if($or($inmulti(%__saved_genre%,j pop),$inmulti(%__saved_genre%,j-pop),$inmulti(%__saved_genre%,k pop),$inmulti(%__saved_genre%,k-pop)),
     $setmulti(genre,%genre%; Asia)
     $setmulti(genre,%genre%; World)
 
@@ -633,8 +503,7 @@ $if($or($inmulti(%__saved_genre%,j pop),$inmulti(%__saved_genre%,j-pop),
 
 
 # R&B GENRES
-$if($or($inmulti(%__saved_genre%,r&b),
-        $inmulti(%__saved_genre%,blue-eyed soul)),
+$if($or($inmulti(%__saved_genre%,r&b),$inmulti(%__saved_genre%,blue-eyed soul)),
     $setmulti(genre,%genre%; R&B)
 
     $if($inmulti(%__saved_genre%,blue-eyed soul),
@@ -647,10 +516,7 @@ $if($inmulti(%__saved_genre%,contemporary r&b),
 
 
 # SOUL GENRES
-$if($or($inmulti(%__saved_genre%,soul),
-        $inmulti(%__saved_genre%,motown),
-        $inmulti(%__saved_genre%,neo-soul),$inmulti(%__saved_genre%,neo soul),
-        $inmulti(%__saved_genre%,pop soul)),
+$if($or($inmulti(%__saved_genre%,soul),$inmulti(%__saved_genre%,motown),$inmulti(%__saved_genre%,neo-soul),$inmulti(%__saved_genre%,neo soul),$inmulti(%__saved_genre%,pop soul)),
     $setmulti(genre,%genre%; Soul)
 
     $if($inmulti(%__saved_genre%,motown),
@@ -672,53 +538,13 @@ $if($inmulti(%__saved_genre%,reggae),
 
 
 # ROCK GENRES
-$if($or($inmulti(%__saved_genre%,rock),
-    $inmulti(%__saved_genre%,acid rock),
-        $inmulti(%__saved_genre%,adult contemporary),
-        $inmulti(%__saved_genre%,alternative rock),
-        $inmulti(%__saved_genre%,arena rock),
-        $inmulti(%__saved_genre%,acoustic rock),
-        $inmulti(%__saved_genre%,art rock),
-        $inmulti(%__saved_genre%,comedy rock),
-        $inmulti(%__saved_genre%,dance rock),
-        $inmulti(%__saved_genre%,electronic rock),
-        $inmulti(%__saved_genre%,experimental rock),
-        $inmulti(%__saved_genre%,folk rock),
-        $inmulti(%__saved_genre%,grunge),
-        $inmulti(%__saved_genre%,glam rock),
-        $inmulti(%__saved_genre%,hard rock),
-        $inmulti(%__saved_genre%,heartland rock),
-        $inmulti(%__saved_genre%,indie rock),
-        $inmulti(%__saved_genre%,jangle pop),
-        $inmulti(%__saved_genre%,jangle rock),
-        $inmulti(%__saved_genre%,jazz rock),
-        $inmulti(%__saved_genre%,post-grunge),
-        $inmulti(%__saved_genre%,post grunge),
-        $inmulti(%__saved_genre%,post-punk),
-        $inmulti(%__saved_genre%,post punk),
-        $inmulti(%__saved_genre%,progressive rock),
-        $inmulti(%__saved_genre%,neo-progressive rock),
-        $inmulti(%__saved_genre%,neo progressive rock),
-        $inmulti(%__saved_genre%,psychedelic rock),
-        $inmulti(%__saved_genre%,space rock),
-        $inmulti(%__saved_genre%,neo-space rock),
-        $inmulti(%__saved_genre%,neo space rock),
-        $inmulti(%__saved_genre%,piano rock),
-        $inmulti(%__saved_genre%,pop rock),
-        $inmulti(%__saved_genre%,punk),
-        $inmulti(%__saved_genre%,punk rock),
-        $inmulti(%__saved_genre%,rock musical),
-        $inmulti(%__saved_genre%,rock opera),
-        $inmulti(%__saved_genre%,soft rock),
-        $inmulti(%__saved_genre%,symphonic rock)),
+$if($or($inmulti(%__saved_genre%,rock),$inmulti(%__saved_genre%,acid rock),$inmulti(%__saved_genre%,adult contemporary),$inmulti(%__saved_genre%,alternative rock),$inmulti(%__saved_genre%,arena rock),$inmulti(%__saved_genre%,acoustic rock),$inmulti(%__saved_genre%,art rock),$inmulti(%__saved_genre%,comedy rock),$inmulti(%__saved_genre%,dance rock),$inmulti(%__saved_genre%,electronic rock),$inmulti(%__saved_genre%,experimental rock),$inmulti(%__saved_genre%,folk rock),$inmulti(%__saved_genre%,grunge),$inmulti(%__saved_genre%,glam rock),$inmulti(%__saved_genre%,hard rock),$inmulti(%__saved_genre%,heartland rock),$inmulti(%__saved_genre%,indie rock),$inmulti(%__saved_genre%,jangle pop),$inmulti(%__saved_genre%,jangle rock),$inmulti(%__saved_genre%,jazz rock),$inmulti(%__saved_genre%,post-grunge),$inmulti(%__saved_genre%,post grunge),$inmulti(%__saved_genre%,post-punk),$inmulti(%__saved_genre%,post punk),$inmulti(%__saved_genre%,progressive rock),$inmulti(%__saved_genre%,neo-progressive rock),$inmulti(%__saved_genre%,neo progressive rock),$inmulti(%__saved_genre%,psychedelic rock),$inmulti(%__saved_genre%,space rock),$inmulti(%__saved_genre%,neo-space rock),$inmulti(%__saved_genre%,neo space rock),$inmulti(%__saved_genre%,piano rock),$inmulti(%__saved_genre%,pop rock),$inmulti(%__saved_genre%,punk),$inmulti(%__saved_genre%,punk rock),$inmulti(%__saved_genre%,jazz funk),$inmulti(%__saved_genre%,jazz-funk),$inmulti(%__saved_genre%,rock opera),$inmulti(%__saved_genre%,soft rock),$inmulti(%__saved_genre%,symphonic rock)),
     $setmulti(genre,%genre%; Rock)
 
     $if($inmulti(%__saved_genre%,alternative rock),
         $setmulti(genre,%genre%; Alternative Rock))
 
-    $if($or($inmulti(%__saved_genre%,acoustic rock),
-            $inmulti(%__saved_genre%,jangle pop),
-            $inmulti(%__saved_genre%,jangle rock)),
+    $if($or($inmulti(%__saved_genre%,acoustic rock),$inmulti(%__saved_genre%,jangle pop),$inmulti(%__saved_genre%,jangle rock)),
         $setmulti(genre,%genre%; Acoustic Rock))
 
     $if($inmulti(%__saved_genre%,arena rock),
@@ -764,26 +590,17 @@ $if($or($inmulti(%__saved_genre%,rock),
     $if($inmulti(%__saved_genre%,jazz rock),
         $setmulti(genre,%genre%; Jazz Rock))
 
-    $if($or($inmulti(%__saved_genre%,progressive rock),
-            $inmulti(%__saved_genre%,neo-progressive rock),
-            $inmulti(%__saved_genre%,neo progressive rock),
-            $inmulti(%__saved_genre%,space rock),
-            $inmulti(%__saved_genre%,neo-space rock),
-            $inmulti(%__saved_genre%,neo space rock)),
+    $if($or($inmulti(%__saved_genre%,progressive rock),$inmulti(%__saved_genre%,neo-progressive rock),$inmulti(%__saved_genre%,neo progressive rock),$inmulti(%__saved_genre%,space rock),$inmulti(%__saved_genre%,neo-space rock),$inmulti(%__saved_genre%,neo space rock)),
         $setmulti(genre,%genre%; Progressive Rock)
 
-        $if($or($inmulti(%__saved_genre%,neo-progressive rock),
-                $inmulti(%__saved_genre%,neo progressive rock)),
+        $if($or($inmulti(%__saved_genre%,neo-progressive rock),$inmulti(%__saved_genre%,neo progressive rock)),
             $setmulti(genre,%genre%; Neo-Progressive Rock))
 
-        $if($or($inmulti(%__saved_genre%,space rock),
-                $inmulti(%__saved_genre%,neo-space rock),
-                $inmulti(%__saved_genre%,neo space rock)),
+        $if($or($inmulti(%__saved_genre%,space rock),$inmulti(%__saved_genre%,neo-space rock),$inmulti(%__saved_genre%,neo space rock)),
             $setmulti(genre,%genre%; Space Rock))
     )
 
-    $if($or($inmulti(%__saved_genre%,psychedelic rock),
-            $inmulti(%__saved_genre%,acid rock)),
+    $if($or($inmulti(%__saved_genre%,psychedelic rock),$inmulti(%__saved_genre%,acid rock)),
         $setmulti(genre,%genre%; Psychedelic Rock)
 
         $if($inmulti(%__saved_genre%,acid rock),
@@ -798,8 +615,7 @@ $if($or($inmulti(%__saved_genre%,rock),
         $setmulti(genre,%genre%; Pop)
     )
 
-    $if($or($inmulti(%__saved_genre%,punk),
-            $inmulti(%__saved_genre%,punk rock)),
+    $if($or($inmulti(%__saved_genre%,punk),$inmulti(%__saved_genre%,punk rock)),
         $setmulti(genre,%genre%; Punk Rock))
 
     $if($inmulti(%__saved_genre%,rock musical),
@@ -808,20 +624,17 @@ $if($or($inmulti(%__saved_genre%,rock),
     $if($inmulti(%__saved_genre%,rock opera),
         $setmulti(genre,%genre%; Rock Opera))
 
-    $if($or($inmulti(%__saved_genre%,soft rock),
-            $inmulti(%__saved_genre%,adult contemporary)),
+    $if($or($inmulti(%__saved_genre%,soft rock),$inmulti(%__saved_genre%,adult contemporary)),
         $setmulti(genre,%genre%; Soft Rock)
 
         $if($inmulti(%__saved_genre%,adult contemporary),
             $setmulti(genre,%genre%; Adult Contemporary))
     )
 
-    $if($or($inmulti(%__saved_genre%,post-punk),
-            $inmulti(%__saved_genre%,post punk)),
+    $if($or($inmulti(%__saved_genre%,post-punk),$inmulti(%__saved_genre%,post punk)),
         $setmulti(genre,%genre%; Post-Punk))
 
-    $if($or($inmulti(%__saved_genre%,post-grunge),
-            $inmulti(%__saved_genre%,post grunge)),
+    $if($or($inmulti(%__saved_genre%,post-grunge),$inmulti(%__saved_genre%,post grunge)),
         $setmulti(genre,%genre%; Post-Grunge))
 
     $if($inmulti(%__saved_genre%,symphonic rock),
@@ -838,10 +651,7 @@ $if($inmulti(%__saved_genre%,new wave),
     $setmulti(genre,%genre%; New Wave))
 
 # METAL GENRES
-$if($or($inmulti(%__saved_genre%,metal),
-        $inmulti(%__saved_genre%,glam metal),
-        $inmulti(%__saved_genre%,heavy metal),
-        $inmulti(%__saved_genre%,pop metal)),
+$if($or($inmulti(%__saved_genre%,metal),$inmulti(%__saved_genre%,glam metal),$inmulti(%__saved_genre%,heavy metal),$inmulti(%__saved_genre%,pop metal)),
     $setmulti(genre,%genre%; Metal)
 
     $if($inmulti(%__saved_genre%,glam metal),
@@ -857,24 +667,16 @@ $if($inmulti(%__saved_genre%,alternative metal),
 
 
 # WORLD GENRES
-$if($or($inmulti(%__saved_genre%,world),
-        $inmulti(%__saved_genre%,africa),$inmulti(%__saved_genre%,african),
-        $inmulti(%__saved_genre%,armenia),$inmulti(%__saved_genre%,armenian),
-        $inmulti(%__saved_genre%,brazil),$inmulti(%__saved_genre%,brazilian),
-        $inmulti(%__saved_genre%,oceania),
-        $inmulti(%__saved_genre%,polka)),
+$if($or($inmulti(%__saved_genre%,world),$inmulti(%__saved_genre%,africa),$inmulti(%__saved_genre%,african),$inmulti(%__saved_genre%,armenia),$inmulti(%__saved_genre%,armenian),$inmulti(%__saved_genre%,brazil),$inmulti(%__saved_genre%,brazilian),$inmulti(%__saved_genre%,oceania),$inmulti(%__saved_genre%,polka)),
     $setmulti(genre,%genre%; World)
 
-    $if($or($inmulti(%__saved_genre%,africa),
-            $inmulti(%__saved_genre%,african)),
+    $if($or($inmulti(%__saved_genre%,africa),$inmulti(%__saved_genre%,african)),
         $setmulti(genre,%genre%; Africa))
 
-    $if($or($inmulti(%__saved_genre%,armenia),
-            $inmulti(%__saved_genre%,armenian)),
+    $if($or($inmulti(%__saved_genre%,armenia),$inmulti(%__saved_genre%,armenian)),
         $setmulti(genre,%genre%; Armenian))
 
-    $if($or($inmulti(%__saved_genre%,brazil),
-            $inmulti(%__saved_genre%,brazilian)),
+    $if($or($inmulti(%__saved_genre%,brazil),$inmulti(%__saved_genre%,brazilian)),
         $setmulti(genre,%genre%; Brazilian))
 
     $if($inmulti(%__saved_genre%,oceania),
@@ -885,8 +687,7 @@ $if($or($inmulti(%__saved_genre%,world),
 )
 
 # Add Adjacent Genres
-$if($or($inmulti(%__saved_genre%,celt),
-        $inmulti(%__saved_genre%,celtic)),
+$if($or($inmulti(%__saved_genre%,celt),$inmulti(%__saved_genre%,celtic)),
     $setmulti(genre,%genre%; Celtic))
 
 
@@ -900,10 +701,7 @@ $if($inmulti(%__saved_genre%,christmas),
 $if($inmulti(%__saved_genre%,comedy),
     $setmulti(genre,%genre%; Comedy))
 
-$if($or($inmulti(%__saved_genre%,dj mixed),
-        $inmulti(%__saved_genre%,dj mix),
-        $inmulti(%__saved_genre%,mixed),
-        $inmulti(%__saved_genre%,mix)),
+$if($or($inmulti(%__saved_genre%,dj mixed),$inmulti(%__saved_genre%,dj mix),$inmulti(%__saved_genre%,mixed),$inmulti(%__saved_genre%,mix)),
     $setmulti(genre,%genre%; DJ Mixed))
 
 $if($inmulti(%__saved_genre%,experimental),
@@ -912,19 +710,15 @@ $if($inmulti(%__saved_genre%,experimental),
 $if($inmulti(%__saved_genre%,mod),
     $setmulti(genre,%genre%; Mod))
 
-$if($or($inmulti(%__saved_genre%,musical theatre),
-        $inmulti(%__saved_genre%,musical),
-        $inmulti(%__saved_genre%,musicals)),
+$if($or($inmulti(%__saved_genre%,musical theatre),$inmulti(%__saved_genre%,musical),$inmulti(%__saved_genre%,musicals)),
     $setmulti(genre,%genre%; Musical Theatre))
 
-$if($or($inmulti(%__saved_genre%,neo-psychedelia),
-        $inmulti(%__saved_genre%,neo psychedelia)),
+$if($or($inmulti(%__saved_genre%,neo-psychedelia),$inmulti(%__saved_genre%,neo psychedelia)),
     $setmulti(genre,%genre%; Neo-Psychedelia))
 
 $if($inmulti(%__saved_genre%,poetry),
-    $setmulti(genre,%genre%; Poetry),
-    $setmulti(genre,%genre%; Spoken Word)
-)
+    $setmulti(genre,%genre%; Poetry)
+    $setmulti(genre,%genre%; Spoken Word))
 
 $if($inmulti(%__saved_genre%,soundtrack),
     $setmulti(genre,%genre%; Soundtrack))
@@ -986,10 +780,7 @@ $if($and($inmulti(%genre%,Glam Metal),$inmulti(%genre%,Rock)),
 $if($and($inmulti(%genre%,Glam Rock),$inmulti(%genre%,Metal)),
     $setmulti(genre,%genre%; Glam Metal))
 
-$if($and($inmulti(%genre%,Electronic),
-         $or($inmulti(%genre%,Contemporary Classical),
-             $inmulti(%genre%,Modern Classical),
-             $inmulti(%genre%,Post-Classical))),
+$if($and($inmulti(%genre%,Electronic),$or($inmulti(%genre%,Contemporary Classical),$inmulti(%genre%,Modern Classical),$inmulti(%genre%,Post-Classical))),
     $setmulti(genre,%genre%; IDM))
 
 $if($and($inmulti(%genre%,indie),$inmulti(%genre%,Folk)),
