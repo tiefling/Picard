@@ -823,7 +823,7 @@ $if($and($inmulti(%genre%,Orchestral),$inmulti(%genre%,Rock)),
 # Report Unused / Unaccounted Genres not in Unwanted list
 $setmulti(__used_genre,$lower(%genre%))
 $foreach(%__saved_genre%,
-    $if($or($inmulti(%__used_genre%,%_loop_value%),$ne_any(%_loop_value%,cinematic classical,neo-classical,instrumental)),,
+    $if($or($inmulti(%__used_genre%,%_loop_value%),$eq_any(%_loop_value%,cinematic classical,neo-classical,instrumental)),,
         $setmulti(__unused_genre,%__unused_genre%; %_loop_value%)
     )
 )
