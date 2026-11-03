@@ -1,0 +1,3 @@
+$set(__new_genre,Soundtrack)
+$setmulti(genre,$unique($sortmulti(%genre%; %__new_genre%)))
+$cleanmulti(genre)

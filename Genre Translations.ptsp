@@ -18,7 +18,7 @@ script: "$noop(Can use get_original here but - Needs Picard 3)\n$set(__temp_genr
   \ classical),$inmulti(%__saved_genre%,classical period),$inmulti(%__saved_genre%,concerto),$inmulti(%__saved_genre%,contemporary\
   \ classical),$inmulti(%__saved_genre%,cello concerto),$inmulti(%__saved_genre%,fantasia),$inmulti(%__saved_genre%,gregorian\
   \ chant),$inmulti(%__saved_genre%,impressionism),$inmulti(%__saved_genre%,medieval),$inmulti(%__saved_genre%,minimalism),$inmulti(%__saved_genre%,modern\
-  \ classical),$inmulti(%__saved_genre%,modernism),$inmulti(%__saved_genre%,neo-classical),$inmulti(%__saved_genre%,neoclassical),$inmulti(%__saved_genre%,neoclassicism),$inmulti(%__saved_genre%,opera),$inmulti(%__saved_genre%,post-classical),$inmulti(%__saved_genre%,post-minimalism),$inmulti(%__saved_genre%,postminimalism),$inmulti(%__saved_genre%,renaissance),$inmulti(%__saved_genre%,requiem),$inmulti(%__saved_genre%,rhapsody),$inmulti(%__saved_genre%,romantic\
+  \ classical),$inmulti(%__saved_genre%,modernism),$inmulti(%__saved_genre%,neo-classical),$inmulti(%__saved_genre%,neoclassical),$inmulti(%__saved_genre%,neoclassicism),$inmulti(%__saved_genre%,opera),$inmulti(%__saved_genre%,song),$inmulti(%__saved_genre%,post-classical),$inmulti(%__saved_genre%,post-minimalism),$inmulti(%__saved_genre%,postminimalism),$inmulti(%__saved_genre%,renaissance),$inmulti(%__saved_genre%,requiem),$inmulti(%__saved_genre%,rhapsody),$inmulti(%__saved_genre%,romantic\
   \ classical),$inmulti(%__saved_genre%,romantic),$inmulti(%__saved_genre%,sacred\
   \ vocal music),$inmulti(%__saved_genre%,score),$inmulti(%__saved_genre%,film score),$inmulti(%__saved_genre%,string\
   \ quartet),$inmulti(%__saved_genre%,symphony),$inmulti(%__saved_genre%,theme and\
@@ -80,9 +80,10 @@ script: "$noop(Can use get_original here but - Needs Picard 3)\n$set(__temp_genr
   \    $setmulti(genre,%genre%; Ambient))\n\n$if($or($inmulti(%__saved_genre%,bristol\
   \ sound),$inmulti(%__saved_genre%,bristol)),\n    $setmulti(genre,%genre%; Bristol\
   \ Sound))\n\n$if($inmulti(%__saved_genre%,chillwave),\n    $setmulti(genre,%genre%;\
-  \ Chillwave))\n\n$if($or($inmulti(%__saved_genre%,downtempo),$inmulti(%__saved_genre%,chilled\
+  \ Chillwave))\n\n$if($or($inmulti(%__saved_genre%,downtempo),$inmulti(%__saved_genre%,chillout),$inmulti(%__saved_genre%,chill),$inmulti(%__saved_genre%,chill-out),$inmulti(%__saved_genre%,chilled\
   \ electronica),$inmulti(%__saved_genre%,dub),$inmulti(%__saved_genre%,folktronica),$inmulti(%__saved_genre%,trip\
-  \ hop)),\n    $setmulti(genre,%genre%; Downtempo)\n\n    $if($inmulti(%__saved_genre%,dub),\n\
+  \ hop)),\n    $setmulti(genre,%genre%; Downtempo)\n\n    $if($or($inmulti(%__saved_genre%,chillout),$inmulti(%__saved_genre%,chill),$inmulti(%__saved_genre%,chill-out),$inmulti(%__saved_genre%,chilled\
+  \ electronica)),\n        $setmulti(genre,%genre%; Chillout))\n\n    $if($inmulti(%__saved_genre%,dub),\n\
   \        $setmulti(genre,%genre%; Dub))\n\n    $if($inmulti(%__saved_genre%,folktronica),\n\
   \        $setmulti(genre,%genre%; Folktronica)\n        $setmulti(genre,%genre%;\
   \ Folk)\n    )\n\n    $if($inmulti(%__saved_genre%,trip hop),\n        $setmulti(genre,%genre%;\
@@ -106,25 +107,31 @@ script: "$noop(Can use get_original here but - Needs Picard 3)\n$set(__temp_genr
   \  \n    $if($inmulti(%__saved_genre%,jungle),\n        $setmulti(genre,%genre%;\
   \ Jungle))\n)\n\n# ELECTRONIC + EDM GENRES\n# EDM is considered a parent Genre to\
   \ all Electronic Dance Music\n$if($or($inmulti(%__saved_genre%,electronic),$inmulti(%__saved_genre%,electronica),$inmulti(%__saved_genre%,chilled\
-  \ electronica)),\n    $setmulti(genre,%genre%; Electronic))\n\n$if($or($inmulti(%__saved_genre%,dj\
-  \ electronica),$inmulti(%__saved_genre%,dubstep),$inmulti(%__saved_genre%,edm),$inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,deep\
-  \ house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro\
-  \ house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive\
+  \ electronica),$inmulti(%__saved_genre%,electro),$inmulti(%__saved_genre%,leftfield)),\n\
+  \    $setmulti(genre,%genre%; Electronic))\n\n$if($or($inmulti(%__saved_genre%,dj\
+  \ electronica),$inmulti(%__saved_genre%,dubstep),$inmulti(%__saved_genre%,edm),$inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,acid\
+  \ house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,broken\
+  \ beat),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic\
+  \ house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive\
   \ house),$inmulti(%__saved_genre%,industrial),$inmulti(%__saved_genre%,techno),$inmulti(%__saved_genre%,hard\
   \ techno),$inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard\
   \ trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive\
   \ trance)),\n    $setmulti(genre,%genre%; EDM)\n    $setmulti(genre,%genre%; Electronic)\n\
   \n    $if($inmulti(%__saved_genre%,dubstep),\n        $setmulti(genre,%genre%; Dubstep))\n\
-  \n    $if($or($inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro\
-  \ house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french\
-  \ house),$inmulti(%__saved_genre%,progressive house)),\n        $setmulti(genre,%genre%;\
-  \ House)\n\n        $if($inmulti(%__saved_genre%,deep house),\n            $setmulti(genre,%genre%;\
-  \ Deep House))\n\n        $if($inmulti(%__saved_genre%,electro house),\n       \
-  \     $setmulti(genre,%genre%; Electro House))\n\n        $if($inmulti(%__saved_genre%,epic\
+  \n    $if($or($inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,broken\
+  \ beat)),\n        $setmulti(genre,%genre%; Breakbeat))\n\n    $if($or($inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,acid\
+  \ house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,deep\
+  \ house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro\
+  \ house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive\
+  \ house)),\n        $setmulti(genre,%genre%; House)\n\n        $if($inmulti(%__saved_genre%,deep\
+  \ house),\n            $setmulti(genre,%genre%; Deep House))\n\n        $if($inmulti(%__saved_genre%,electro\
+  \ house),\n            $setmulti(genre,%genre%; Electro House))\n\n        $if($inmulti(%__saved_genre%,epic\
   \ house),\n            $setmulti(genre,%genre%; Epic House))\n\n        $if($or($inmulti(%__saved_genre%,euro\
   \ house),$inmulti(%__saved_genre%,french house)),\n            $setmulti(genre,%genre%;\
   \ Euro House))\n\n        $if($inmulti(%__saved_genre%,progressive house),\n   \
-  \         $setmulti(genre,%genre%; Progressive House))\n    )\n\n    $if($inmulti(%__saved_genre%,industrial),\n\
+  \         $setmulti(genre,%genre%; Progressive House))\n\n        $if($or($inmulti(%__saved_genre%,acid\
+  \ house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house)),\n\
+  \            $setmulti(genre,%genre%; Acid House))\n    )\n\n    $if($inmulti(%__saved_genre%,industrial),\n\
   \        $setmulti(genre,%genre%; Industrial))\n\n    $if($or($inmulti(%__saved_genre%,techno),$inmulti(%__saved_genre%,hard\
   \ techno)),\n        $setmulti(genre,%genre%; Techno)\n        \n        $if($inmulti(%__saved_genre%,hard\
   \ techno),\n            $setmulti(genre,%genre%; Hard Techno))\n    )\n\n    $if($or($inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,goa\
@@ -186,9 +193,10 @@ script: "$noop(Can use get_original here but - Needs Picard 3)\n$set(__temp_genr
   \ jazz),$inmulti(%__saved_genre%,nu-jazz),$inmulti(%__saved_genre%,neo-jazz)),\n\
   \    $setmulti(genre,%genre%; Nu Jazz))\n\n\n# POP GENRES\n$if($or($inmulti(%__saved_genre%,pop),$inmulti(%__saved_genre%,alternative\
   \ pop),$inmulti(%__saved_genre%,art pop),$inmulti(%__saved_genre%,bedroom pop),$inmulti(%__saved_genre%,chamber\
-  \ pop),$inmulti(%__saved_genre%,dance pop),$inmulti(%__saved_genre%,dark pop),$inmulti(%__saved_genre%,electropop),$inmulti(%__saved_genre%,folk\
-  \ pop),$inmulti(%__saved_genre%,indie pop),$inmulti(%__saved_genre%,jazz pop),$inmulti(%__saved_genre%,la\
-  \ pop),$inmulti(%__saved_genre%,psychedelic pop),$inmulti(%__saved_genre%,new romantic),$inmulti(%__saved_genre%,progressive\
+  \ pop),$inmulti(%__saved_genre%,dance pop),$inmulti(%__saved_genre%,dark pop),$inmulti(%__saved_genre%,electropop),$inmulti(%__saved_genre%,europop),$inmulti(%__saved_genre%,euro\
+  \ pop),$inmulti(%__saved_genre%,euro-pop),$inmulti(%__saved_genre%,folk pop),$inmulti(%__saved_genre%,indie\
+  \ pop),$inmulti(%__saved_genre%,jazz pop),$inmulti(%__saved_genre%,la pop),$inmulti(%__saved_genre%,psychedelic\
+  \ pop),$inmulti(%__saved_genre%,new romantic),$inmulti(%__saved_genre%,progressive\
   \ pop),$inmulti(%__saved_genre%,retro pop),$inmulti(%__saved_genre%,shiver pop),$inmulti(%__saved_genre%,synth-pop),$inmulti(%__saved_genre%,synth\
   \ pop),$inmulti(%__saved_genre%,synthpop)),\n    $setmulti(genre,%genre%; Pop)\n\
   \n    $if($inmulti(%__saved_genre%,alternative pop),\n        $setmulti(genre,%genre%;\
@@ -198,14 +206,15 @@ script: "$noop(Can use get_original here but - Needs Picard 3)\n$set(__temp_genr
   \ pop),\n        $setmulti(genre,%genre%; Chamber Pop))\n\n    $if($inmulti(%__saved_genre%,dance\
   \ pop),\n        $setmulti(genre,%genre%; Dance Pop))\n\n    $if($inmulti(%__saved_genre%,dark\
   \ pop),\n        $setmulti(genre,%genre%; Dark Pop))\n\n    $if($inmulti(%__saved_genre%,electropop),\n\
-  \        $setmulti(genre,%genre%; Electropop))\n\n    $if($inmulti(%__saved_genre%,folk\
-  \ pop),\n        $setmulti(genre,%genre%; Folk Pop)\n        $setmulti(genre,%genre%;\
-  \ Folk)\n    )\n\n    $if($inmulti(%__saved_genre%,indie pop),\n        $setmulti(genre,%genre%;\
-  \ Indie Pop))\n\n    $if($inmulti(%__saved_genre%,jazz pop),\n        $setmulti(genre,%genre%;\
-  \ Jazz Pop))\n    \n    $if($inmulti(%__saved_genre%,la pop),\n        $setmulti(genre,%genre%;\
-  \ LA Pop))\n\n    $if($inmulti(%__saved_genre%,psychedelic pop),\n        $setmulti(genre,%genre%;\
-  \ Psychedelic Pop))\n\n    $if($inmulti(%__saved_genre%,new romantic),\n       \
-  \ $setmulti(genre,%genre%; New Romantic))\n\n    $if($inmulti(%__saved_genre%,progressive\
+  \        $setmulti(genre,%genre%; Electropop))\n        \n    $if($or($inmulti(%__saved_genre%,europop),$inmulti(%__saved_genre%,euro\
+  \ pop),$inmulti(%__saved_genre%,euro-pop)),\n        $setmulti(genre,%genre%; Europop))\n\
+  \n    $if($inmulti(%__saved_genre%,folk pop),\n        $setmulti(genre,%genre%;\
+  \ Folk Pop)\n        $setmulti(genre,%genre%; Folk)\n    )\n\n    $if($inmulti(%__saved_genre%,indie\
+  \ pop),\n        $setmulti(genre,%genre%; Indie Pop))\n\n    $if($inmulti(%__saved_genre%,jazz\
+  \ pop),\n        $setmulti(genre,%genre%; Jazz Pop))\n    \n    $if($inmulti(%__saved_genre%,la\
+  \ pop),\n        $setmulti(genre,%genre%; LA Pop))\n\n    $if($inmulti(%__saved_genre%,psychedelic\
+  \ pop),\n        $setmulti(genre,%genre%; Psychedelic Pop))\n\n    $if($inmulti(%__saved_genre%,new\
+  \ romantic),\n        $setmulti(genre,%genre%; New Romantic))\n\n    $if($inmulti(%__saved_genre%,progressive\
   \ pop),\n        $setmulti(genre,%genre%; Progressive Pop))\n\n    $if($inmulti(%__saved_genre%,retro\
   \ pop),\n        $setmulti(genre,%genre%; Retro Pop))\n\n    $if($inmulti(%__saved_genre%,shiver\
   \ pop),\n        $setmulti(genre,%genre%; Shiver Pop))\n\n    $if($or($inmulti(%__saved_genre%,synth-pop),$inmulti(%__saved_genre%,synth\
@@ -242,17 +251,16 @@ script: "$noop(Can use get_original here but - Needs Picard 3)\n$set(__temp_genr
   \ rock),$inmulti(%__saved_genre%,space rock),$inmulti(%__saved_genre%,neo-space\
   \ rock),$inmulti(%__saved_genre%,neo space rock),$inmulti(%__saved_genre%,piano\
   \ rock),$inmulti(%__saved_genre%,pop rock),$inmulti(%__saved_genre%,punk),$inmulti(%__saved_genre%,punk\
-  \ rock),$inmulti(%__saved_genre%,jazz funk),$inmulti(%__saved_genre%,jazz-funk),$inmulti(%__saved_genre%,rock\
-  \ opera),$inmulti(%__saved_genre%,soft rock),$inmulti(%__saved_genre%,symphonic\
-  \ rock)),\n    $setmulti(genre,%genre%; Rock)\n\n    $if($inmulti(%__saved_genre%,alternative\
-  \ rock),\n        $setmulti(genre,%genre%; Alternative Rock))\n\n    $if($or($inmulti(%__saved_genre%,acoustic\
-  \ rock),$inmulti(%__saved_genre%,jangle pop),$inmulti(%__saved_genre%,jangle rock)),\n\
-  \        $setmulti(genre,%genre%; Acoustic Rock))\n\n    $if($inmulti(%__saved_genre%,arena\
-  \ rock),\n        $setmulti(genre,%genre%; Arena Rock))\n\n    $if($inmulti(%__saved_genre%,dance\
-  \ rock),\n        $setmulti(genre,%genre%; Dance Rock))\n\n    $if($inmulti(%__saved_genre%,electronic\
-  \ rock),\n        $setmulti(genre,%genre%; Electronic Rock)\n        $setmulti(genre,%genre%;\
-  \ Electronic)\n    )\n\n    $if($inmulti(%__saved_genre%,experimental rock),\n \
-  \       $setmulti(genre,%genre%; Experimental Rock))\n\n    $if($inmulti(%__saved_genre%,art\
+  \ rock),$inmulti(%__saved_genre%,rock musical),$inmulti(%__saved_genre%,rock opera),$inmulti(%__saved_genre%,soft\
+  \ rock),$inmulti(%__saved_genre%,symphonic rock)),\n    $setmulti(genre,%genre%;\
+  \ Rock)\n\n    $if($inmulti(%__saved_genre%,alternative rock),\n        $setmulti(genre,%genre%;\
+  \ Alternative Rock))\n\n    $if($or($inmulti(%__saved_genre%,acoustic rock),$inmulti(%__saved_genre%,jangle\
+  \ pop),$inmulti(%__saved_genre%,jangle rock)),\n        $setmulti(genre,%genre%;\
+  \ Acoustic Rock))\n\n    $if($inmulti(%__saved_genre%,arena rock),\n        $setmulti(genre,%genre%;\
+  \ Arena Rock))\n\n    $if($inmulti(%__saved_genre%,dance rock),\n        $setmulti(genre,%genre%;\
+  \ Dance Rock))\n\n    $if($inmulti(%__saved_genre%,electronic rock),\n        $setmulti(genre,%genre%;\
+  \ Electronic Rock)\n        $setmulti(genre,%genre%; Electronic)\n    )\n\n    $if($inmulti(%__saved_genre%,experimental\
+  \ rock),\n        $setmulti(genre,%genre%; Experimental Rock))\n\n    $if($inmulti(%__saved_genre%,art\
   \ rock),\n        $setmulti(genre,%genre%; Art Rock))\n\n    $if($inmulti(%__saved_genre%,comedy\
   \ rock),\n        $setmulti(genre,%genre%; Comedy Rock))\n\n    $if($inmulti(%__saved_genre%,folk\
   \ rock),\n        $setmulti(genre,%genre%; Folk Rock)\n        $setmulti(genre,%genre%;\
@@ -344,10 +352,20 @@ script: "$noop(Can use get_original here but - Needs Picard 3)\n$set(__temp_genr
   \    $setmulti(genre,%genre%; Soul Blues))\n\n$if($and($inmulti(%genre%,Soul),$inmulti(%genre%,Jazz)),\n\
   \    $setmulti(genre,%genre%; Soul Jazz))\n\n$if($and($inmulti(%genre%,Orchestral),$inmulti(%genre%,Rock)),\n\
   \    $setmulti(genre,%genre%; Symphonic Rock))\n\n\n# Report Unused / Unaccounted\
-  \ Genres not in Unwanted list\n$setmulti(__used_genre,$lower(%genre%))\n$foreach(%__saved_genre%,\n\
-  \    $if($or($inmulti(%__used_genre%,%_loop_value%),$eq_any(%_loop_value%,cinematic\
-  \ classical,neo-classical,instrumental)),,\n        $setmulti(__unused_genre,%__unused_genre%;\
-  \ %_loop_value%)\n    )\n)\n$cleanmulti(__unused_genre)\n$setmulti(Comment [unused_genres],$unique(%__unused_genre%))\n\
+  \ Genres not in Unwanted list\n$setmulti(__used_genre,$lower(%genre%))\n# Source\
+  \ genres mapped to a different output label\n$setmulti(__mapped_genre_sources,2010+\
+  \ post digital era pop; acid; acid-house; african; afro cuban jazz; armenia; brazil;\
+  \ breaks; bristol; broken beat; cello concerto; celt; chill; chill-out; chilled\
+  \ electronica; cuban jazz; dj electronica; dj mix; drum n bass; electro; electronica;\
+  \ euro pop; euro-pop; film score; french house; j-pop; jangle pop; jangle rock;\
+  \ jazz funk; k-pop; leftfield; lo fi; mix; mixed; musical; musicals; neo progressive\
+  \ rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical;\
+  \ nu-jazz; pop metal; post grunge; post punk; postminimalism; psy-trance; punk;\
+  \ rap; romantic classical; singer songwriter; song; synth pop; synthpop; vocal)\n\
+  $setmulti(__ignored_genre_sources,cinematic classical; dance; neo-classical; instrumental)\n\
+  $set(__unused_genre,)\n$foreach(%__saved_genre%,\n    $if($or($inmulti(%__used_genre%,%_loop_value%),$inmulti(%__mapped_genre_sources%,%_loop_value%),$inmulti(%__ignored_genre_sources%,%_loop_value%)),,\n\
+  \        $setmulti(__unused_genre,%__unused_genre%; %_loop_value%)\n    )\n)\n$cleanmulti(__unused_genre)\n\
+  $setmulti(Comment [unused_genres],$unique(%__unused_genre%))\n$unset(__unused_genre)\n\
   \n$setmulti(genre,$unique(%genre%))\n$cleanmulti(genre)\n$unset(__saved_genre)\n\
-  $unset(__temp_genre)\n"
-id: aa840079-d2c5-41d2-b201-453db2fb88a8
+  $unset(__temp_genre)\n$unset(__mapped_genre_sources)\n$unset(__ignored_genre_sources)\n"
+id: 9ec602c8-0d02-450a-b3b1-b478762de96e
