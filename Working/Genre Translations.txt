@@ -532,7 +532,26 @@ $if($or($inmulti(%__saved_genre%,nu jazz),$inmulti(%__saved_genre%,nu-jazz),$inm
 
 
 # POP GENRES
-$if($inmulti(%__saved_genre%,pop),
+$if($or($inmulti(%__saved_genre%,pop),
+        $inmulti(%__saved_genre%,alternative pop),
+        $inmulti(%__saved_genre%,art pop),
+        $inmulti(%__saved_genre%,bedroom pop),
+        $inmulti(%__saved_genre%,chamber pop),
+        $inmulti(%__saved_genre%,dance pop),
+        $inmulti(%__saved_genre%,dark pop),
+        $inmulti(%__saved_genre%,electropop),
+        $inmulti(%__saved_genre%,folk pop),
+        $inmulti(%__saved_genre%,indie pop),
+        $inmulti(%__saved_genre%,jazz pop),
+        $inmulti(%__saved_genre%,la pop),
+        $inmulti(%__saved_genre%,psychedelic pop),
+        $inmulti(%__saved_genre%,new romantic),
+        $inmulti(%__saved_genre%,progressive pop),
+        $inmulti(%__saved_genre%,retro pop),
+        $inmulti(%__saved_genre%,shiver pop),
+        $inmulti(%__saved_genre%,synth-pop),
+        $inmulti(%__saved_genre%,synth pop),
+        $inmulti(%__saved_genre%,synthpop)),
     $setmulti(genre,%genre%; Pop)
 
     $if($inmulti(%__saved_genre%,alternative pop),
