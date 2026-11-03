@@ -1,0 +1,30 @@
+title: Clean Ballet Movements from Title
+script_language_version: '1.1'
+script: |
+  $set(__temp_movement,%title%)
+  $set(Comment [wip],)
+
+  $set(work,$rreplace(%work%,\, op\(.*\),))
+  $set(work,$replace(%work%,The Sleeping Beauty,Sleeping Beauty))
+
+  $set(__temp_movement,$replace(%__temp_movement%,%work%: ,))
+  $set(__temp_act_title,$rsearch(%__temp_movement%,"\(.*\)")
+  $if(%__temp_act_title%,
+      $set(__temp_act_title, "%__temp_act_title%" :),
+
+      $set(__temp_movement,$rreplace(%__temp_movement%,Prologue\(\\.|:\),Prologue:))
+      $set(__temp_movement,$rreplace(%__temp_movement%,Act One\(\\.|:\),Act I:))
+      $set(__temp_movement,$rreplace(%__temp_movement%,Act Two\(\\.|:\),Act II:))
+      $set(__temp_movement,$rreplace(%__temp_movement%,Act Three\(\\.|:\),Act III:))
+      $set(__temp_movement,$rreplace(%__temp_movement%,Act Four\(\\.|:\),Act IV:))
+      $set(__temp_movement,$rreplace(%__temp_movement%,Act One,Act I))
+      $set(__temp_movement,$rreplace(%__temp_movement%,Act Two,Act II))
+      $set(__temp_movement,$rreplace(%__temp_movement%,Act Three,Act III))
+      $set(__temp_movement,$rreplace(%__temp_movement%,Act Four,Act IV))
+  ))
+
+  $set(movement,%__temp_movement%)
+
+  $unset(__temp_movement)
+  $unset(__temp_act_title)
+id: 399c8a19-aa5d-49bf-b339-d6974ac7a965

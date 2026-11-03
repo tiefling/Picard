@@ -1,0 +1,27 @@
+title: Create Track Works (Advanced)
+script_language_version: '1.1'
+script: |
+  $set(__temp_work,$if(%work%,%work%,%title%))
+  $set(__temp_movement,%title%)
+
+  # List in reverse priority order so last takes precedence
+  $setmulti(__test_sep,: )
+  $setmulti(__test_sep, - )
+
+  $foreach(%__test_sep%,
+      $set(__idx,$find(%title%,%_loop_value%))
+      $if(%__idx%,
+          $set(__temp_work,$substr(%title%,0,%__idx%))
+          $set(__temp_movement,$replace($substr(%title%,%__idx%),%__test_sep%,))
+      )
+  )
+
+  $set(work,%__temp_work%)
+  $set(movement,%__temp_movement%)
+  $delete(movementnumber)
+  $delete(movementtotal)
+
+  $set(__temp_work,)
+  $set(__temp_movement,)
+  $set(__temp_sep,)
+id: 99a4c0a8-0f86-40d3-b9b8-150a8b023832

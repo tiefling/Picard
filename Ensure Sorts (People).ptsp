@@ -1,0 +1,37 @@
+title: Ensure Sorts (People)
+script_language_version: '1.1'
+script: |
+  # Create the sort fields
+  $if(%artist%,$if(%artistsort%,,
+      $set(artistsort,$swapprefix(%artist%,$substr(%artist%,0,$find(%artist%, ))))
+  ))
+
+  $set(__temp_aa,$lower(%albumartist%))
+  $if($or($eq(various artists,%__temp_aa%),$eq(various,%__temp_aa%)),
+      $set(albumartist,Various Artists)
+      $set(albumartistsort,Various Artists),
+      $set(%albumartist%,Various Artists)
+      $if(%albumartist%,$if(%albumartistsort%,,
+          $set(albumartistsort,$swapprefix(%albumartist%,$substr(%albumartist%,0,$find(%albumartist%, ))))))
+  )
+
+  $if(%artist%,$if(%artists%,,
+      $setmulti(artists,%artist%)))
+
+  $if(%band%,$if(%band_sort%,,
+      $set(band_sort,$swapprefix(%band%))))
+
+  $if(%choir%,$if(%choir_sort%,,
+      $set(choir_sort,$swapprefix(%choir%))))
+
+  $if(%composer%,$if(%composersort%,,
+      $set(composersort,$swapprefix(%composer%,$substr(%composer%,0,$find(%composer%, ))))))
+
+  $if(%ensemble%,$if(%ensemble_sort%,,
+      $set(ensemble_sort,$swapprefix(%ensemble%))))
+
+  $if(%orchestra%,$if(%orchestra_sort%,,
+      $set(orchestra_sort,$swapprefix(%orchestra%))))
+
+  $set(__temp_aa,)
+id: cdc54b23-43ce-49ec-b4b6-b0f88c28da25

@@ -1,0 +1,39 @@
+title: Strip from Classical
+script_language_version: '1.1'
+script: |
+  $delete(style)
+  $delete(top_work)
+  $delete(work)
+  $delete(movement)
+  $delete(movementnumber)
+  $delete(movementtotal)
+
+  $delete(stamp)
+
+  $delete(band)
+  $delete(bandsort)
+  $delete(band_sort)
+
+  $delete(composer)
+  $delete(composersort)
+  $delete(composer_sort)
+
+  $delete(ensemble)
+  $delete(ensemblesort)
+  $delete(ensemble_sort)
+
+  $delete(orchestra)
+  $delete(orchestrasort)
+  $delete(orchestra_sort)
+
+  $delete(soloist)
+  $delete(soloists)
+  $delete(soloistsort)
+  $delete(soloistssort)
+  $delete(soloist_sort)
+  $delete(soloists_sort)
+
+  $delete(trackartist)
+  $delete(trackartistsort)
+  $delete(track_artist_sort)
+id: 445a5f78-9700-4748-9993-a00e5e9b2767

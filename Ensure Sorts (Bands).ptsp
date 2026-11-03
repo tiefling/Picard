@@ -1,0 +1,28 @@
+title: Ensure Sorts (Bands)
+script_language_version: '1.1'
+script: |
+  # Create the sort fields as copies - No sort changes
+  $if(%artist%,$if(%artistsort%,,
+      $set(artistsort,$swapprefix(%artist%))))
+
+  $if(%albumartist%,$if(%albumartistsort%,,
+      $set(albumartistsort,$swapprefix(%albumartist%))))
+
+  $if(%artist%,$if(%artists%,,
+      $setmulti(artists,%artist%)))
+
+  $if(%band%,$if(%band_sort%,,
+      $set(band_sort,$swapprefix(%band%))))
+
+  $if(%choir%,$if(%choir_sort%,,
+      $set(choir_sort,$swapprefix(%choir%))))
+
+  $if(%composer%,$if(%composersort%,,
+      $setmulti(composersort,$swapprefix(%composer%))))
+
+  $if(%ensemble%,$if(%ensemble_sort%,,
+      $set(ensemble_sort,$swapprefix(%ensemble%))))
+
+  $if(%orchestra%,$if(%orchestra_sort%,,
+      $set(orchestra_sort,$swapprefix(%orchestra%))))
+id: 0abd3d31-de5f-4626-b65d-58f379a5bb7f
