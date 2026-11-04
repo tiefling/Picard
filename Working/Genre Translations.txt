@@ -181,7 +181,7 @@ $if($or($inmulti(%__saved_genre%,bristol sound),$inmulti(%__saved_genre%,bristol
 $if($inmulti(%__saved_genre%,chillwave),
     $setmulti(genre,%genre%; Chillwave))
 
-$if($or($inmulti(%__saved_genre%,downtempo),$inmulti(%__saved_genre%,chillout),$inmulti(%__saved_genre%,chill),$inmulti(%__saved_genre%,chill-out),$inmulti(%__saved_genre%,chilled electronica),$inmulti(%__saved_genre%,dub),$inmulti(%__saved_genre%,folktronica),$inmulti(%__saved_genre%,trip hop),$inmulti(%__saved_genre%,trip-hop)),
+$if($or($inmulti(%__saved_genre%,downtempo),$inmulti(%__saved_genre%,chillout),$inmulti(%__saved_genre%,chill),$inmulti(%__saved_genre%,chill-out),$inmulti(%__saved_genre%,chilled electronica),$inmulti(%__saved_genre%,dub),$inmulti(%__saved_genre%,folktronica),$inmulti(%__saved_genre%,lounge),$inmulti(%__saved_genre%,trip hop),$inmulti(%__saved_genre%,trip-hop)),
     $setmulti(genre,%genre%; Downtempo)
 
     $if($or($inmulti(%__saved_genre%,chillout),$inmulti(%__saved_genre%,chill),$inmulti(%__saved_genre%,chill-out),$inmulti(%__saved_genre%,chilled electronica)),
@@ -194,6 +194,9 @@ $if($or($inmulti(%__saved_genre%,downtempo),$inmulti(%__saved_genre%,chillout),$
         $setmulti(genre,%genre%; Folktronica)
         $setmulti(genre,%genre%; Folk)
     )
+
+    $if($inmulti(%__saved_genre%,lounge),
+        $setmulti(genre,%genre%; Lounge))
 
     $if($or($inmulti(%__saved_genre%,trip hop),$inmulti(%__saved_genre%,trip-hop)),
         $setmulti(genre,%genre%; Trip Hop))
@@ -397,7 +400,7 @@ $if($or($inmulti(%__saved_genre%,hip hop),$inmulti(%__saved_genre%,alternative h
 
 
 # JAZZ GENRES
-$if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmulti(%__saved_genre%,afro-cuban jazz),$inmulti(%__saved_genre%,afro cuban jazz),$inmulti(%__saved_genre%,cuban jazz),$inmulti(%__saved_genre%,avant-garde jazz),$inmulti(%__saved_genre%,jazzstep),$inmulti(%__saved_genre%,orchestral jazz),$inmulti(%__saved_genre%,soul jazz),$inmulti(%__saved_genre%,swing)),
+$if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmulti(%__saved_genre%,afro-cuban jazz),$inmulti(%__saved_genre%,afro cuban jazz),$inmulti(%__saved_genre%,cuban jazz),$inmulti(%__saved_genre%,avant-garde jazz),$inmulti(%__saved_genre%,contemporary jazz),$inmulti(%__saved_genre%,jazzstep),$inmulti(%__saved_genre%,orchestral jazz),$inmulti(%__saved_genre%,smooth jazz),$inmulti(%__saved_genre%,soul jazz),$inmulti(%__saved_genre%,swing)),
     $setmulti(genre,%genre%; Jazz)
 
     $if($inmulti(%__saved_genre%,acid jazz),
@@ -417,6 +420,10 @@ $if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmu
     $if($inmulti(%__saved_genre%,orchestral jazz),
         $setmulti(genre,%genre%; Orchestral)
         $setmulti(genre,%genre%; Orchestral Jazz)
+    )
+
+    $if($inmulti(%__saved_genre%,smooth jazz),
+        $setmulti(genre,%genre%; Smooth Jazz)
     )
 
     $if($inmulti(%__saved_genre%,soul jazz),
@@ -835,8 +842,8 @@ $if($and($inmulti(%genre%,Orchestral),$inmulti(%genre%,Rock)),
 # Report Unused / Unaccounted Genres not in Unwanted list
 $setmulti(__used_genre,$lower(%genre%))
 # Source genres mapped to a different output label
-$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid-house; african; afro cuban jazz; armenia; brazil; breaks; bristol; broken beat; cello concerto; celt; chill; chill-out; chilled electronica; cuban jazz; dj electronica; dj mix; drum n bass; electro; electronica; euro pop; euro-pop; film score; french house; j-pop; jangle pop; jangle rock; jazz funk; k-pop; leftfield; lo fi; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; nu-jazz; pop metal; post grunge; post punk; postminimalism; psy-trance; punk; rap; romantic classical; singer songwriter; song; synth pop; synthpop; trip-hop; vocal)
-$setmulti(__ignored_genre_sources,cinematic classical; dance; neo-classical; instrumental)
+$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid-house; african; afro cuban jazz; armenia; brazil; breaks; bristol; broken beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; cuban jazz; dj electronica; dj mix; drum n bass; electro; electronica; euro pop; euro-pop; film score; french house; j-pop; jangle pop; jangle rock; jazz funk; k-pop; leftfield; lo fi; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; nu-jazz; pop metal; post grunge; post punk; postminimalism; psy-trance; punk; rap; romantic classical; singer songwriter; song; synth pop; synthpop; trip-hop; vocal)
+$setmulti(__ignored_genre_sources,cinematic classical; dance; neo-classical; instrumental; jazz fusion)
 $set(__unused_genre,)
 $foreach(%__saved_genre%,
     $if($or($inmulti(%__used_genre%,%_loop_value%),$inmulti(%__mapped_genre_sources%,%_loop_value%),$inmulti(%__ignored_genre_sources%,%_loop_value%)),,
