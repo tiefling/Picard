@@ -1,8 +1,0 @@
-title: Create Full Album Work and Movements
-script_language_version: '1.1'
-script: |
-  $set(work,%album%)
-  $set(movement,%title%)
-  $set(movementnumber,%_absolutetracknumber%)
-  $set(movementtotal,%_totalalbumtracks%)
-id: f99c56a8-37b2-42c5-b70a-e2d0f7339b40

@@ -1,0 +1,8 @@
+$set(work,%album%)
+
+$set(__temp_movement,%title%)
+$if($eq(0,$find(%title%,%album%)),$set(__temp_movement,$replace(%title%,%album%,)))
+
+$set(movement,%__temp_movement%)
+$set(movementnumber,%_absolutetracknumber%)
+$set(movementtotal,%_totalalbumtracks%)

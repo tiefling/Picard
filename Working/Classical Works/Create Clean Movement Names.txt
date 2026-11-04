@@ -1,0 +1,27 @@
+$set(__temp_movement,%title%)
+$set(__temp_work,%work%)
+
+$set(__temp_work,$rreplace(%__temp_work%,\, op\(.*\),))
+$set(__temp_work,$replace(%work%,The Sleeping Beauty,Sleeping Beauty))
+
+$set(__temp_movement,$replace(%__temp_movement%,%__temp_work%: ,))
+$set(__temp_act_title,$rsearch(%__temp_movement%,"\(.*\)")
+$if(%__temp_act_title%,
+    $set(__temp_act_title, "%__temp_act_title%" :),
+
+    $set(__temp_movement,$rreplace(%__temp_movement%,Prologue\(\\.|:\),Prologue:))
+    $set(__temp_movement,$rreplace(%__temp_movement%,Act One\(\\.|:\),Act I:))
+    $set(__temp_movement,$rreplace(%__temp_movement%,Act Two\(\\.|:\),Act II:))
+    $set(__temp_movement,$rreplace(%__temp_movement%,Act Three\(\\.|:\),Act III:))
+    $set(__temp_movement,$rreplace(%__temp_movement%,Act Four\(\\.|:\),Act IV:))
+    $set(__temp_movement,$rreplace(%__temp_movement%,Act One,Act I))
+    $set(__temp_movement,$rreplace(%__temp_movement%,Act Two,Act II))
+    $set(__temp_movement,$rreplace(%__temp_movement%,Act Three,Act III))
+    $set(__temp_movement,$rreplace(%__temp_movement%,Act Four,Act IV))
+))
+
+$set(movement,%__temp_movement%)
+
+$unset(__temp_movement)
+$unset(__temp_work)
+$unset(__temp_act_title)

@@ -1,0 +1,4 @@
+$set(work,%title%)
+$set(movement,%title%)
+$delete(movementnumber)
+$delete(movementtotal)
