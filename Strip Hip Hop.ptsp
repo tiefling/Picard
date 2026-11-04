@@ -1,6 +1,0 @@
-title: Strip Hip Hop
-script_language_version: '1.1'
-script: |
-  $set(__bad_genre,Hip Hop)
-  $if($inmulti(%genre%,%__bad_genre%),$setmulti(genre,$map(%genre%,$if($eq(%_loop_value%,%__bad_genre%),,%_loop_value%))))
-id: ff34af8e-bde8-4aa1-8ccb-913fea818889

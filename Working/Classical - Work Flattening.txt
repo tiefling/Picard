@@ -1,0 +1,8 @@
+$if(%top_work%,$set(work,%top_work%))
+
+# Lose Top Work / Style
+$delete(style)
+$delete(top_work)
+
+# Clean Name
+$set(title,$replace($if(%title%,%title%,Unknown), - ,: ))

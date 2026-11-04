@@ -1,0 +1,2 @@
+$set(__bad_genre,Hip Hop)
+$if($inmulti(%genre%,%__bad_genre%),$setmulti(genre,$map(%genre%,$if($eq(%_loop_value%,%__bad_genre%),,%_loop_value%))))
