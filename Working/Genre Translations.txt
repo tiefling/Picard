@@ -54,8 +54,11 @@ $if($or($inmulti(%__saved_genre%,classical),$inmulti(%__saved_genre%,ballet),$in
             $setmulti(genre,%genre%; Requiem))
     )
 
-    $if($inmulti(%__saved_genre%,classical period),
-        $setmulti(genre,%genre%; Classical Period))
+    $if($or($inmulti(%__saved_genre%,classical period),$inmulti(%__saved_genre%,sonata)),
+        $setmulti(genre,%genre%; Classical Period)
+
+        $if($inmulti(%__saved_genre%,sonata),
+            $setmulti(genre,%genre%; Sonata)))
 
     $if($or($inmulti(%__saved_genre%,concerto),$inmulti(%__saved_genre%,cello concerto)),
         $setmulti(genre,%genre%; Concerto))

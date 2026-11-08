@@ -5,8 +5,8 @@ $if(%artist%,$if(%artistsort%,,
 
 $set(__temp_aa,$lower(%albumartist%))
 $if($or($eq(various artists,%__temp_aa%),$eq(various,%__temp_aa%)),
-    $set(albumartist,Various Artists)
-    $set(albumartistsort,Various Artists),
+    $set(%albumartist%,Various Artists)
+    $set(%albumartistsort%,Various Artists),
     $set(%albumartist%,Various Artists)
     $if(%albumartist%,$if(%albumartistsort%,,
         $set(albumartistsort,$swapprefix(%albumartist%,$substr(%albumartist%,0,$find(%albumartist%, ))))))
