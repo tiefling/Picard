@@ -720,7 +720,7 @@ $if($or($inmulti(%__saved_genre%,celt),$inmulti(%__saved_genre%,celtic)),
 $if($inmulti(%__saved_genre%,avant-garde),
     $setmulti(genre,%genre%; Avant-Garde))
 
-$if($inmulti(%__saved_genre%,christmas),
+$if($or($inmulti(%__saved_genre%,christmas),$inmulti(%__saved_genre%,christmas music)),
     $setmulti(genre,%genre%; Christmas))
 
 $if($inmulti(%__saved_genre%,comedy),
@@ -848,7 +848,7 @@ $if($and($inmulti(%genre%,Orchestral),$inmulti(%genre%,Rock)),
 # Report Unused / Unaccounted Genres not in Unwanted list
 $setmulti(__used_genre,$lower(%genre%))
 # Source genres mapped to a different output label
-$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid-house; african; afro cuban jazz; armenia; brazil; breaks; bristol; broken beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; cuban jazz; dj electronica; dj mix; drum n bass; electro; electronica; euro pop; euro-pop; film score; french house; j-pop; jangle pop; jangle rock; jazz funk; k-pop; leftfield; lo fi; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; nu-jazz; pop metal; post grunge; post punk; postminimalism; psy-trance; punk; rap; romantic classical; song; symphonic prog; singer songwriter; synth pop; synthpop; trip-hop; vocal)
+$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid-house; african; afro cuban jazz; armenia; brazil; breaks; bristol; broken beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; cuban jazz; dj electronica; dj mix; drum n bass; electro; electronica; euro pop; euro-pop; film score; french house; j-pop; jangle pop; jangle rock; jazz funk; k-pop; leftfield; lo fi; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; nu-jazz; pop metal; post grunge; post punk; postminimalism; psy-trance; punk; rap; romantic classical; song; symphonic prog; singer songwriter; synth pop; synthpop; trip-hop; vocal; christmas music)
 $setmulti(__ignored_genre_sources,cinematic classical; dance; neo-classical; instrumental; jazz fusion)
 $set(__unused_genre,)
 $foreach(%__saved_genre%,
