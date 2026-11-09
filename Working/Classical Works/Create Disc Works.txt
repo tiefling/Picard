@@ -1,0 +1,23 @@
+$set(__temp_work,$if(%work%,%work%,$if(%discsubtitle%,%discsubtitle%,$if(%discnumber%,%album% - Part %discnumber%,%album%))))
+$set(__temp_movement,%title%)
+
+# List in reverse priority order so last takes precedence
+$setmulti(__test_sep,: )
+$setmulti(__test_sep, - )
+
+$foreach(%__test_sep%,
+    $set(__idx,$find(%title%,%_loop_value%))
+    $if(%__idx%,
+        $set(__temp_work,$substr(%title%,0,%__idx%))
+        $set(__temp_movement,$replace($substr(%title%,%__idx%),%__test_sep%,))
+    )
+)
+
+$set(work,%__temp_work%)
+$set(movement,%__temp_movement%)
+$set(movementnumber,%tracknumber%)
+$set(movementtotal,%totaltracks%)
+
+$set(__temp_work,)
+$set(__temp_movement,)
+$set(__test_sep,)
