@@ -859,7 +859,7 @@ $if($and($inmulti(%genre%,Orchestral),$inmulti(%genre%,Rock)),
 $setmulti(__used_genre,$lower(%genre%))
 # Source genres mapped to a different output label
 $setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid-house; ambient pop; african; afro cuban jazz; armenia; brazil; breaks; bristol; broken beat; big-beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; cuban jazz; dj electronica; dj mix; drum n bass; electro; electronica; euro pop; euro-pop; film score; french house; glitch; glitch hop; glitch hop edm; j-pop; jangle pop; jangle rock; jazz funk; k-pop; leftfield; lo fi; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; nu-jazz; pop metal; post grunge; post punk; postminimalism; psy-trance; punk; rap; romantic classical; song; symphonic prog; singer songwriter; synth pop; synthpop; trip-hop; vocal; christmas music)
-$setmulti(__ignored_genre_sources,cinematic classical; dance; neo-classical; instrumental; jazz fusion)
+$setmulti(__ignored_genre_sources,bluegrass; cinematic classical; club; dance; easy listening; neo-classical; instrumental; jazz fusion)
 $set(__unused_genre,)
 $foreach(%__saved_genre%,
     $if($or($inmulti(%__used_genre%,%_loop_value%),$inmulti(%__mapped_genre_sources%,%_loop_value%),$inmulti(%__ignored_genre_sources%,%_loop_value%)),,
