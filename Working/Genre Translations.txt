@@ -255,25 +255,25 @@ $if($or($inmulti(%__saved_genre%,drum & bass),$inmulti(%__saved_genre%,drum and 
 
 # ELECTRONIC + EDM GENRES
 # EDM is considered a parent Genre to all Electronic Dance Music
-$if($or($inmulti(%__saved_genre%,electronic),$inmulti(%__saved_genre%,electronica),$inmulti(%__saved_genre%,chilled electronica),$inmulti(%__saved_genre%,electro),$inmulti(%__saved_genre%,leftfield),$inmulti(%__saved_genre%,glitch),$inmulti(%__saved_genre%,glitch hop),$inmulti(%__saved_genre%,glitch hop edm)),
-    $setmulti(genre,%genre%; Electronic))
+$if($or($inmulti(%__saved_genre%,electronic),$inmulti(%__saved_genre%,electronica),$inmulti(%__saved_genre%,chilled electronica),$inmulti(%__saved_genre%,electro),$inmulti(%__saved_genre%,leftfield),$inmulti(%__saved_genre%,glitch),$inmulti(%__saved_genre%,glitch hop),$inmulti(%__saved_genre%,glitch hop edm),$inmulti(%__saved_genre%,big beat),$inmulti(%__saved_genre%,big-beat)),
+    $setmulti(genre,%genre%; Electronic)
 
-$if($or($inmulti(%__saved_genre%,glitch),$inmulti(%__saved_genre%,glitch hop),$inmulti(%__saved_genre%,glitch hop edm)),
-    $setmulti(genre,%genre%; Glitch))
+    $if($or($inmulti(%__saved_genre%,big beat),$inmulti(%__saved_genre%,big-beat)),
+        $setmulti(genre,%genre%; Big Beat))
 
-$if($or($inmulti(%__saved_genre%,dj electronica),$inmulti(%__saved_genre%,dubstep),$inmulti(%__saved_genre%,edm),$inmulti(%__saved_genre%,glitch hop edm),$inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,acid house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,broken beat),$inmulti(%__saved_genre%,big beat),$inmulti(%__saved_genre%,big-beat),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house),$inmulti(%__saved_genre%,industrial),$inmulti(%__saved_genre%,dark electro),$inmulti(%__saved_genre%,techno),$inmulti(%__saved_genre%,hard techno),$inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive trance)),
+    $if($or($inmulti(%__saved_genre%,glitch),$inmulti(%__saved_genre%,glitch hop),$inmulti(%__saved_genre%,glitch hop edm)),
+        $setmulti(genre,%genre%; Glitch))
+)
+
+$if($or($inmulti(%__saved_genre%,dj electronica),$inmulti(%__saved_genre%,dubstep),$inmulti(%__saved_genre%,edm),$inmulti(%__saved_genre%,glitch hop edm),$inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,acid house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,broken beat),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house),$inmulti(%__saved_genre%,industrial),$inmulti(%__saved_genre%,dark electro),$inmulti(%__saved_genre%,techno),$inmulti(%__saved_genre%,hard techno),$inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive trance)),
     $setmulti(genre,%genre%; EDM)
     $setmulti(genre,%genre%; Electronic)
 
     $if($inmulti(%__saved_genre%,dubstep),
         $setmulti(genre,%genre%; Dubstep))
 
-    $if($or($inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,broken beat),$inmulti(%__saved_genre%,big beat),$inmulti(%__saved_genre%,big-beat)),
-        $setmulti(genre,%genre%; Breakbeat)
-
-        $if($or($inmulti(%__saved_genre%,big beat),$inmulti(%__saved_genre%,big-beat)),
-            $setmulti(genre,%genre%; Big Beat))
-    )
+    $if($or($inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,broken beat)),
+        $setmulti(genre,%genre%; Breakbeat))
 
     $if($or($inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,acid house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house)),
         $setmulti(genre,%genre%; House)
