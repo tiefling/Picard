@@ -255,7 +255,7 @@ $if($or($inmulti(%__saved_genre%,drum & bass),$inmulti(%__saved_genre%,drum and 
 
 # ELECTRONIC + EDM GENRES
 # EDM is considered a parent Genre to all Electronic Dance Music
-$if($or($inmulti(%__saved_genre%,electronic),$inmulti(%__saved_genre%,electronica),$inmulti(%__saved_genre%,chilled electronica),$inmulti(%__saved_genre%,electro),$inmulti(%__saved_genre%,leftfield),$inmulti(%__saved_genre%,glitch),$inmulti(%__saved_genre%,glitch hop),$inmulti(%__saved_genre%,glitch hop edm),$inmulti(%__saved_genre%,big beat),$inmulti(%__saved_genre%,big-beat)),
+$if($or($inmulti(%__saved_genre%,electronic),$inmulti(%__saved_genre%,electronica),$inmulti(%__saved_genre%,chilled electronica),$inmulti(%__saved_genre%,electro),$inmulti(%__saved_genre%,leftfield),$inmulti(%__saved_genre%,glitch),$inmulti(%__saved_genre%,glitch hop),$inmulti(%__saved_genre%,glitch hop edm),$inmulti(%__saved_genre%,big beat),$inmulti(%__saved_genre%,big-beat),$inmulti(%__saved_genre%,ambient trance),$inmulti(%__saved_genre%,ambient house),$inmulti(%__saved_genre%,ambient techno)),
     $setmulti(genre,%genre%; Electronic)
 
     $if($or($inmulti(%__saved_genre%,big beat),$inmulti(%__saved_genre%,big-beat)),
@@ -263,6 +263,21 @@ $if($or($inmulti(%__saved_genre%,electronic),$inmulti(%__saved_genre%,electronic
 
     $if($or($inmulti(%__saved_genre%,glitch),$inmulti(%__saved_genre%,glitch hop),$inmulti(%__saved_genre%,glitch hop edm)),
         $setmulti(genre,%genre%; Glitch))
+
+    $if($inmulti(%__saved_genre%,ambient trance),
+        $setmulti(genre,%genre%; Ambient)
+        $setmulti(genre,%genre%; Trance)
+        $setmulti(genre,%genre%; Ambient Trance))
+
+    $if($inmulti(%__saved_genre%,ambient house),
+        $setmulti(genre,%genre%; Ambient)
+        $setmulti(genre,%genre%; House)
+        $setmulti(genre,%genre%; Ambient House))
+
+    $if($inmulti(%__saved_genre%,ambient techno),
+        $setmulti(genre,%genre%; Ambient)
+        $setmulti(genre,%genre%; Techno)
+        $setmulti(genre,%genre%; Ambient Techno))
 )
 
 $if($or($inmulti(%__saved_genre%,dj electronica),$inmulti(%__saved_genre%,dubstep),$inmulti(%__saved_genre%,edm),$inmulti(%__saved_genre%,glitch hop edm),$inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,acid house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,broken beat),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house),$inmulti(%__saved_genre%,industrial),$inmulti(%__saved_genre%,dark electro),$inmulti(%__saved_genre%,techno),$inmulti(%__saved_genre%,hard techno),$inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive trance)),
@@ -819,7 +834,7 @@ $if($and($inmulti(%genre%,Glam Metal),$inmulti(%genre%,Rock)),
 $if($and($inmulti(%genre%,Glam Rock),$inmulti(%genre%,Metal)),
     $setmulti(genre,%genre%; Glam Metal))
 
-$if($and($inmulti(%genre%,Electronic),$or($inmulti(%genre%,Contemporary Classical),$inmulti(%genre%,Modern Classical),$inmulti(%genre%,Post-Classical))),
+$if($and($inmulti(%genre%,Electronic),$or($inmulti(%genre%,Contemporary Classical),$inmulti(%genre%,Modern Classical),$inmulti(%genre%,Post-Classical),$inmulti(%genre%,Ambient Trance),$inmulti(%genre%,Ambient House),$inmulti(%genre%,Ambient Techno))),
     $setmulti(genre,%genre%; IDM))
 
 $if($and($inmulti(%genre%,indie),$inmulti(%genre%,Folk)),
