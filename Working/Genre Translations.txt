@@ -175,8 +175,11 @@ $if($inmulti(%__saved_genre%,british rhythm & blues),
 
 # CHILLOUT / AMBIENT / IDM GENRES
 # All Adjacent Genres - No Parent
-$if($or($inmulti(%__saved_genre%,ambient),$inmulti(%__saved_genre%,ambient pop)),
-    $setmulti(genre,%genre%; Ambient))
+$if($or($inmulti(%__saved_genre%,ambient),$inmulti(%__saved_genre%,ambient pop),$inmulti(%__saved_genre%,space ambient),$inmulti(%__saved_genre%,berlin school)),
+    $setmulti(genre,%genre%; Ambient)
+
+    $if($inmulti(%__saved_genre%,space ambient),
+        $setmulti(genre,%genre%; Space Ambient)))
 
 $if($or($inmulti(%__saved_genre%,bristol sound),$inmulti(%__saved_genre%,bristol)),
     $setmulti(genre,%genre%; Bristol Sound))
@@ -880,7 +883,7 @@ $if($and($inmulti(%genre%,Orchestral),$inmulti(%genre%,Rock)),
 # Report Unused / Unaccounted Genres not in Unwanted list
 $setmulti(__used_genre,$lower(%genre%))
 # Source genres mapped to a different output label
-$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid-house; ambient pop; african; afro cuban jazz; armenia; brazil; breaks; bristol; broken beat; big-beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; cuban jazz; dj electronica; dj mix; drum and bass; drum n bass; electro; electronica; euro pop; euro-pop; film score; french house; glitch; glitch hop; glitch hop edm; j-pop; jangle pop; jangle rock; jazz funk; k-pop; leftfield; lo fi; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; nu-jazz; organic house; pop metal; post grunge; post punk; postminimalism; psy-trance; punk; rap; romantic classical; song; symphonic prog; singer songwriter; synth pop; synthpop; trip-hop; vocal; christmas music)
+$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid-house; ambient pop; african; afro cuban jazz; armenia; berlin school; brazil; breaks; bristol; broken beat; big-beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; cuban jazz; dj electronica; dj mix; drum and bass; drum n bass; electro; electronica; euro pop; euro-pop; film score; french house; glitch; glitch hop; glitch hop edm; j-pop; jangle pop; jangle rock; jazz funk; k-pop; leftfield; lo fi; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; nu-jazz; organic house; pop metal; post grunge; post punk; postminimalism; psy-trance; punk; rap; romantic classical; song; symphonic prog; singer songwriter; synth pop; synthpop; trip-hop; vocal; christmas music)
 $setmulti(__ignored_genre_sources,bluegrass; cinematic classical; club; dance; easy listening; neo-classical; instrumental; jazz fusion)
 $set(__unused_genre,)
 $foreach(%__saved_genre%,
