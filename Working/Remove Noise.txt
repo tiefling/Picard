@@ -67,4 +67,6 @@ $if($eq(%catalognumber%,[none]),$delete(catalognumber))
 $if($eq(%totaldiscs%,1),$delete(discnumber))
 $if($eq(%totaldiscs%,1),$delete(totaldiscs))
 
+$set(tracknumber,$num(%tracknumber%,1))
+
 $unset(length)
