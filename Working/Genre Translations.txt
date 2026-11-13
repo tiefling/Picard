@@ -253,10 +253,10 @@ $if($inmulti(%__saved_genre%,alternative country),
 
 # DRUM & BASS GENRES
 # These Don't Parent with EDM Consistently so are Isolated
-$if($or($inmulti(%__saved_genre%,drum & bass),$inmulti(%__saved_genre%,drum and bass),$inmulti(%__saved_genre%,drum n bass),$inmulti(%__saved_genre%,atmospheric drum & bass),$inmulti(%__saved_genre%,jungle),$in(%_dirname%,Drum & Bass)),
+$if($or($inmulti(%__saved_genre%,drum & bass),$inmulti(%__saved_genre%,drum and bass),$inmulti(%__saved_genre%,drum n bass),$inmulti(%__saved_genre%,atmospheric drum & bass),$inmulti(%__saved_genre%,atmospheric drum and bass),$inmulti(%__saved_genre%,jungle),$in(%_dirname%,Drum & Bass)),
     $setmulti(genre,%genre%; Drum & Bass)
 
-    $if($inmulti(%__saved_genre%,atmospheric drum & bass),
+    $if($or($inmulti(%__saved_genre%,atmospheric drum & bass),$inmulti(%__saved_genre%,atmospheric drum and bass)),
         $setmulti(genre,%genre%; Atmospheric Drum & Bass))
     
     $if($inmulti(%__saved_genre%,jungle),
@@ -300,17 +300,20 @@ $if($or($inmulti(%__saved_genre%,electronic),$inmulti(%__saved_genre%,electronic
         $setmulti(genre,%genre%; Techno))
 )
 
-$if($or($inmulti(%__saved_genre%,dj electronica),$inmulti(%__saved_genre%,dubstep),$inmulti(%__saved_genre%,edm),$inmulti(%__saved_genre%,glitch hop edm),$inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,garage house),$inmulti(%__saved_genre%,uk garage),$inmulti(%__saved_genre%,garage),$inmulti(%__saved_genre%,future garage),$inmulti(%__saved_genre%,speed garage),$inmulti(%__saved_genre%,microhouse),$inmulti(%__saved_genre%,acid house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,broken beat),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house),$inmulti(%__saved_genre%,industrial),$inmulti(%__saved_genre%,dark electro),$inmulti(%__saved_genre%,techno),$inmulti(%__saved_genre%,deep techno),$inmulti(%__saved_genre%,dub techno),$inmulti(%__saved_genre%,hard techno),$inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,vocal trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard trance),$inmulti(%__saved_genre%,dream trance),$inmulti(%__saved_genre%,melodic trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive trance)),
+$if($or($inmulti(%__saved_genre%,dj electronica),$inmulti(%__saved_genre%,dubstep),$inmulti(%__saved_genre%,edm),$inmulti(%__saved_genre%,rave),$inmulti(%__saved_genre%,glitch hop edm),$inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,garage house),$inmulti(%__saved_genre%,uk garage),$inmulti(%__saved_genre%,garage),$inmulti(%__saved_genre%,future garage),$inmulti(%__saved_genre%,speed garage),$inmulti(%__saved_genre%,microhouse),$inmulti(%__saved_genre%,acid house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,progressive breaks),$inmulti(%__saved_genre%,broken beat),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,eurodance),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house),$inmulti(%__saved_genre%,industrial),$inmulti(%__saved_genre%,dark electro),$inmulti(%__saved_genre%,techno),$inmulti(%__saved_genre%,deep techno),$inmulti(%__saved_genre%,dub techno),$inmulti(%__saved_genre%,hard techno),$inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,tech trance),$inmulti(%__saved_genre%,vocal trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard trance),$inmulti(%__saved_genre%,dream trance),$inmulti(%__saved_genre%,melodic trance),$inmulti(%__saved_genre%,balearic trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive trance)),
     $setmulti(genre,%genre%; EDM)
     $setmulti(genre,%genre%; Electronic)
 
     $if($inmulti(%__saved_genre%,dubstep),
         $setmulti(genre,%genre%; Dubstep))
 
-    $if($or($inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,broken beat)),
+    $if($or($inmulti(%__saved_genre%,breakbeat),$inmulti(%__saved_genre%,breaks),$inmulti(%__saved_genre%,progressive breaks),$inmulti(%__saved_genre%,broken beat)),
         $setmulti(genre,%genre%; Breakbeat))
 
-    $if($or($inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,garage house),$inmulti(%__saved_genre%,uk garage),$inmulti(%__saved_genre%,garage),$inmulti(%__saved_genre%,future garage),$inmulti(%__saved_genre%,speed garage),$inmulti(%__saved_genre%,microhouse),$inmulti(%__saved_genre%,acid house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house)),
+        $if($inmulti(%__saved_genre%,progressive breaks),
+            $setmulti(genre,%genre%; Progressive Breaks))
+
+    $if($or($inmulti(%__saved_genre%,house),$inmulti(%__saved_genre%,garage house),$inmulti(%__saved_genre%,uk garage),$inmulti(%__saved_genre%,garage),$inmulti(%__saved_genre%,future garage),$inmulti(%__saved_genre%,speed garage),$inmulti(%__saved_genre%,microhouse),$inmulti(%__saved_genre%,acid house),$inmulti(%__saved_genre%,acid),$inmulti(%__saved_genre%,acid-house),$inmulti(%__saved_genre%,deep house),$inmulti(%__saved_genre%,electro house),$inmulti(%__saved_genre%,epic house),$inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,eurodance),$inmulti(%__saved_genre%,french house),$inmulti(%__saved_genre%,progressive house)),
         $setmulti(genre,%genre%; House)
 
         $if($or($inmulti(%__saved_genre%,garage house),$inmulti(%__saved_genre%,uk garage),$inmulti(%__saved_genre%,garage),$inmulti(%__saved_genre%,future garage),$inmulti(%__saved_genre%,speed garage)),
@@ -325,7 +328,7 @@ $if($or($inmulti(%__saved_genre%,dj electronica),$inmulti(%__saved_genre%,dubste
         $if($inmulti(%__saved_genre%,epic house),
             $setmulti(genre,%genre%; Epic House))
 
-        $if($or($inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,french house)),
+        $if($or($inmulti(%__saved_genre%,euro house),$inmulti(%__saved_genre%,eurodance),$inmulti(%__saved_genre%,french house)),
             $setmulti(genre,%genre%; Euro House))
 
         $if($inmulti(%__saved_genre%,progressive house),
@@ -352,7 +355,7 @@ $if($or($inmulti(%__saved_genre%,dj electronica),$inmulti(%__saved_genre%,dubste
             $setmulti(genre,%genre%; Hard Techno))
     )
 
-    $if($or($inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,vocal trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard trance),$inmulti(%__saved_genre%,dream trance),$inmulti(%__saved_genre%,melodic trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive trance)),
+    $if($or($inmulti(%__saved_genre%,trance),$inmulti(%__saved_genre%,tech trance),$inmulti(%__saved_genre%,vocal trance),$inmulti(%__saved_genre%,goa trance),$inmulti(%__saved_genre%,hard trance),$inmulti(%__saved_genre%,dream trance),$inmulti(%__saved_genre%,melodic trance),$inmulti(%__saved_genre%,balearic trance),$inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance),$inmulti(%__saved_genre%,progressive trance)),
         $setmulti(genre,%genre%; Trance)
     
         $if($inmulti(%__saved_genre%,goa trance),
@@ -361,14 +364,21 @@ $if($or($inmulti(%__saved_genre%,dj electronica),$inmulti(%__saved_genre%,dubste
         $if($inmulti(%__saved_genre%,hard trance),
             $setmulti(genre,%genre%; Hard Trance))
 
-        $if($or($inmulti(%__saved_genre%,melodic trance),$inmulti(%__saved_genre%,dream trance)),
+        $if($or($inmulti(%__saved_genre%,melodic trance),$inmulti(%__saved_genre%,dream trance),$inmulti(%__saved_genre%,balearic trance)),
             $setmulti(genre,%genre%; Melodic Trance))
+
+        $if($inmulti(%__saved_genre%,balearic trance),
+            $setmulti(genre,%genre%; Chillout))
 
         $if($or($inmulti(%__saved_genre%,psy-trance),$inmulti(%__saved_genre%,psytrance)),
             $setmulti(genre,%genre%; Psytrance))
 
         $if($inmulti(%__saved_genre%,progressive trance),
             $setmulti(genre,%genre%; Progressive Trance))
+
+        $if($inmulti(%__saved_genre%,tech trance),
+            $setmulti(genre,%genre%; Tech Trance)
+            $setmulti(genre,%genre%; Techno))
 )
 )
 
@@ -970,9 +980,9 @@ $if($inmulti(%genre%,IDM),
 # Report Unused / Unaccounted Genres not in Unwanted list
 $setmulti(__used_genre,$lower(%genre%))
 # Source genres mapped to a different output label
-$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid-house; ambient pop; african; afro cuban jazz; armenia; berlin school; bossa nova; brazil; breaks; bristol; broken beat; big-beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; cuban jazz; dark wave; deep techno; dj electronica; dj mix; drum and bass; drum n bass; dub techno; electro; electroacoustic; electronica; ethereal wave; euro pop; euro-pop; film score; freestyle; french house; garage; garage house; future garage; speed garage; glam; glitch; glitch hop; glitch hop edm; j-pop; jangle pop; jangle rock; jazz funk; k-pop; leftfield; lo fi; melodic trance; microhouse; minimal techno; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; neoclassical new age; nu-jazz; organic house; pop metal; post grunge; post-industrial; post punk; postminimalism; psy-trance; punk; rap; romantic classical; roots reggae; song; symphonic prog; singer songwriter; sophisti-pop; synth pop; synthpop; teen pop; tech house; trip-hop; uk garage; vocal; christmas music; dance-pop; alt metal; alt-metal; power pop; aor; chillsynth; vocal trance)
+$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid-house; ambient pop; african; afro cuban jazz; armenia; atmospheric drum and bass; balearic trance; berlin school; bossa nova; brazil; breaks; bristol; broken beat; big-beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; cuban jazz; dark wave; deep techno; dj electronica; dj mix; drum and bass; drum n bass; dub techno; electro; electroacoustic; electronica; ethereal wave; euro pop; euro-pop; eurodance; film score; freestyle; french house; garage; garage house; future garage; speed garage; glam; glitch; glitch hop; glitch hop edm; j-pop; jangle pop; jangle rock; jazz funk; k-pop; leftfield; lo fi; melodic trance; microhouse; minimal techno; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; neoclassical new age; nu-jazz; organic house; pop metal; post grunge; post-industrial; post punk; postminimalism; progressive breaks; psy-trance; punk; rap; rave; romantic classical; roots reggae; song; symphonic prog; singer songwriter; sophisti-pop; synth pop; synthpop; teen pop; tech house; tech trance; trip-hop; uk garage; vocal; christmas music; dance-pop; alt metal; alt-metal; power pop; aor; chillsynth; vocal trance)
 # Source genres ignored
-$setmulti(__ignored_genre_sources,bluegrass; cinematic classical; club; dance; dancehall; easy listening; edm; enka; experimental electronic; neo-classical; instrumental; jazz fusion; progressive; psychedelic)
+$setmulti(__ignored_genre_sources,bluegrass; cinematic classical; club; dance; dancehall; easy listening; edm; enka; experimental electronic; hip house; neo-classical; instrumental; jazz fusion; music hall; progressive; psychedelic)
 $set(__unused_genre,)
 $foreach(%__saved_genre%,
     $if($or($inmulti(%__used_genre%,%_loop_value%),$inmulti(%__mapped_genre_sources%,%_loop_value%),$inmulti(%__ignored_genre_sources%,%_loop_value%)),,
