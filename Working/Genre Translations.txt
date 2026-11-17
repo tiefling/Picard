@@ -23,11 +23,8 @@ $if($or($inmulti(%__saved_genre%,1990s),$in(%_dirname%,1990s)),
 $if($or($inmulti(%__saved_genre%,2000s),$in(%_dirname%,2000s)),
     $setmulti(genre,%genre%; 2000s))
 
-$if($or($inmulti(%__saved_genre%,2010+ post digital era),$in(%_dirname%,2010+ Post-Digital Era)),
-    $setmulti(genre,%genre%; 2010+ Post Digital Era))
-
-$if($or($inmulti(%__saved_genre%,2010+ post digital era pop),$in(%_dirname%,2010+ Post-Digital Era Pop)),
-    $setmulti(genre,%genre%; 2010+ Post Digital Era))
+$if($or($inmulti(%__saved_genre%,2010+ post digital era),$in(%_dirname%,2010+ Post-Digital Era),$inmulti(%__saved_genre%,2010+ post digital era pop),$in(%_dirname%,2010+ Post-Digital Era Pop)),
+    $setmulti(genre,%genre%; 2010+ Post-Digital Era))
 
 # CLASSICAL GENRES
 $if($or($inmulti(%__saved_genre%,classical),$inmulti(%__saved_genre%,ballet),$inmulti(%__saved_genre%,baroque),$inmulti(%__saved_genre%,chamber music),$inmulti(%__saved_genre%,choral),$inmulti(%__saved_genre%,choral symphony),$inmulti(%__saved_genre%,cinematic classical),$inmulti(%__saved_genre%,classical period),$inmulti(%__saved_genre%,concerto),$inmulti(%__saved_genre%,contemporary classical),$inmulti(%__saved_genre%,electroacoustic),$inmulti(%__saved_genre%,cello concerto),$inmulti(%__saved_genre%,fantasia),$inmulti(%__saved_genre%,gregorian chant),$inmulti(%__saved_genre%,impressionism),$inmulti(%__saved_genre%,medieval),$inmulti(%__saved_genre%,minimalism),$inmulti(%__saved_genre%,modern classical),$inmulti(%__saved_genre%,modernism),$inmulti(%__saved_genre%,neo-classical),$inmulti(%__saved_genre%,neoclassical),$inmulti(%__saved_genre%,neoclassical new age),$inmulti(%__saved_genre%,neoclassicism),$inmulti(%__saved_genre%,opera),$inmulti(%__saved_genre%,song),$inmulti(%__saved_genre%,post-classical),$inmulti(%__saved_genre%,post-minimalism),$inmulti(%__saved_genre%,postminimalism),$inmulti(%__saved_genre%,renaissance),$inmulti(%__saved_genre%,requiem),$inmulti(%__saved_genre%,rhapsody),$inmulti(%__saved_genre%,romantic classical),$inmulti(%__saved_genre%,romantic),$inmulti(%__saved_genre%,sacred vocal music),$inmulti(%__saved_genre%,score),$inmulti(%__saved_genre%,film score),$inmulti(%__saved_genre%,string quartet),$inmulti(%__saved_genre%,symphony),$inmulti(%__saved_genre%,theme and variations),$inmulti(%__saved_genre%,vocal),$inmulti(%__saved_genre%,vocal music),$inmulti(%__saved_genre%,waltz)),
