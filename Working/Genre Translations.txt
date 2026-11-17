@@ -493,7 +493,7 @@ $if($or($inmulti(%__saved_genre%,hip hop),$inmulti(%__saved_genre%,alternative h
 
 
 # JAZZ GENRES
-$if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmulti(%__saved_genre%,afro-cuban jazz),$inmulti(%__saved_genre%,afro cuban jazz),$inmulti(%__saved_genre%,bossa nova),$inmulti(%__saved_genre%,big band),$inmulti(%__saved_genre%,cuban jazz),$inmulti(%__saved_genre%,avant-garde jazz),$inmulti(%__saved_genre%,contemporary jazz),$inmulti(%__saved_genre%,jazzstep),$inmulti(%__saved_genre%,orchestral jazz),$inmulti(%__saved_genre%,smooth jazz),$inmulti(%__saved_genre%,soul jazz),$inmulti(%__saved_genre%,swing)),
+$if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmulti(%__saved_genre%,afro-cuban jazz),$inmulti(%__saved_genre%,afro cuban jazz),$inmulti(%__saved_genre%,bossa nova),$inmulti(%__saved_genre%,big band),$inmulti(%__saved_genre%,crossover jazz),$inmulti(%__saved_genre%,cuban jazz),$inmulti(%__saved_genre%,avant-garde jazz),$inmulti(%__saved_genre%,contemporary jazz),$inmulti(%__saved_genre%,jazzstep),$inmulti(%__saved_genre%,orchestral jazz),$inmulti(%__saved_genre%,smooth jazz),$inmulti(%__saved_genre%,soul jazz),$inmulti(%__saved_genre%,swing),$inmulti(%__saved_genre%,vocal jazz)),
     $setmulti(genre,%genre%; Jazz)
 
     $if($inmulti(%__saved_genre%,acid jazz),
@@ -509,6 +509,10 @@ $if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmu
     
     $if($inmulti(%__saved_genre%,avant-garde jazz),
         $setmulti(genre,%genre%; Avant-Garde Jazz))
+
+    $if($inmulti(%__saved_genre%,crossover jazz),
+        $setmulti(genre,%genre%; Jazz Pop)
+    )
     
     $if($inmulti(%__saved_genre%,jazzstep),
         $setmulti(genre,%genre%; Jazzstep))
@@ -524,12 +528,24 @@ $if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmu
 
     $if($inmulti(%__saved_genre%,soul jazz),
         $setmulti(genre,%genre%; Soul Jazz)
-        $setmulti(genre,%genre%; Jazz)
         $setmulti(genre,%genre%; Soul)
     )
 
     $if($or($inmulti(%__saved_genre%,big band),$inmulti(%__saved_genre%,swing)),
         $setmulti(genre,%genre%; Swing))
+
+    $if($inmulti(%__saved_genre%,vocal jazz),
+        $if($or($inmulti(%__saved_genre%,soul),$inmulti(%__saved_genre%,soul jazz)),
+            $setmulti(genre,%genre%; Soul Jazz)
+        )
+        $if($or($inmulti(%__saved_genre%,pop),$inmulti(%__saved_genre%,jazz pop)),
+            $setmulti(genre,%genre%; Jazz Pop)
+        )
+        $if($or($inmulti(%__saved_genre%,rock),$inmulti(%__saved_genre%,soft rock),$inmulti(%__saved_genre%,jazz rock)),
+            $setmulti(genre,%genre%; Jazz Rock)
+        ),
+        $setmulti(genre,%genre%; Acid Jazz)
+    )
 )
 
 # Add Adjacent Genres
@@ -995,7 +1011,7 @@ $if($inmulti(%genre%,IDM),
 # Report Unused / Unaccounted Genres not in Unwanted list
 $setmulti(__used_genre,$lower(%genre%))
 # Source genres mapped to a different output label
-$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid breaks; acid-house; ambient pop; african; afro cuban jazz; armenia; atmospheric drum and bass; balearic trance; berlin school; big band; boom bap; bossa nova; brazil; breakcore; breaks; bristol; broken beat; big-beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; cuban jazz; dark wave; deep techno; dj electronica; dj mix; drum and bass; drum n bass; dub techno; electro; electroacoustic; electronica; ethereal wave; euro pop; euro-pop; eurodance; euro-trance; eurotrance; experimental hip hop; festival progressive house; film score; freestyle; french house; garage; garage house; future garage; speed garage; glam; glitch; glitch hop; glitch hop edm; hardcore hip hop; j-pop; jangle pop; jangle rock; jazz funk; jazz rap; k-pop; leftfield; lo fi; melodic trance; microhouse; minimal techno; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; neoclassical new age; nu-jazz; nu skool breaks; organic house; pop metal; post grunge; post-industrial; post punk; postminimalism; progressive breaks; psy-trance; punk; rap; rave; romantic classical; roots reggae; song; symphonic prog; singer songwriter; sophisti-pop; synth pop; synthpop; teen pop; tech house; tech trance; trance 2.0; trip-hop; uk garage; vocal; christmas music; dance-pop; alt metal; alt-metal; power pop; aor; chillsynth; vocal house; vocal trance)
+$setmulti(__mapped_genre_sources,2010+ post digital era pop; acid; acid breaks; acid-house; ambient pop; african; afro cuban jazz; armenia; atmospheric drum and bass; balearic trance; berlin school; big band; boom bap; bossa nova; brazil; breakcore; breaks; bristol; broken beat; big-beat; cello concerto; celt; chill; chill-out; chilled electronica; contemporary jazz; crossover jazz; cuban jazz; dark wave; deep techno; dj electronica; dj mix; drum and bass; drum n bass; dub techno; electro; electroacoustic; electronica; ethereal wave; euro pop; euro-pop; eurodance; euro-trance; eurotrance; experimental hip hop; festival progressive house; film score; freestyle; french house; garage; garage house; future garage; speed garage; glam; glitch; glitch hop; glitch hop edm; hardcore hip hop; j-pop; jangle pop; jangle rock; jazz funk; jazz rap; k-pop; leftfield; lo fi; melodic trance; microhouse; minimal techno; mix; mixed; musical; musicals; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; neoclassical new age; nu-jazz; nu skool breaks; organic house; pop metal; post grunge; post-industrial; post punk; postminimalism; progressive breaks; psy-trance; punk; rap; rave; romantic classical; roots reggae; song; symphonic prog; singer songwriter; sophisti-pop; synth pop; synthpop; teen pop; tech house; tech trance; trance 2.0; trip-hop; uk garage; vocal; christmas music; dance-pop; alt metal; alt-metal; power pop; aor; chillsynth; vocal house; vocal jazz; vocal trance)
 # Source genres ignored
 $setmulti(__ignored_genre_sources,bluegrass; cinematic classical; club; dance; dancehall; easy listening; edm; enka; experimental electronic; hip house; neo-classical; instrumental; jazz fusion; music hall; progressive; psychedelic)
 $set(__unused_genre,)
