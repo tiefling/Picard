@@ -252,12 +252,40 @@ $if($inmulti(%__saved_genre%,alternative country),
 # These Don't Parent with EDM Consistently so are Isolated
 $if($or($inmulti(%__saved_genre%,drum & bass),$inmulti(%__saved_genre%,drum and bass),$inmulti(%__saved_genre%,drum n bass),$inmulti(%__saved_genre%,atmospheric drum & bass),$inmulti(%__saved_genre%,atmospheric drum and bass),$inmulti(%__saved_genre%,jungle),$in(%_dirname%,Drum & Bass)),
     $setmulti(genre,%genre%; Drum & Bass)
-
-    $if($or($inmulti(%__saved_genre%,atmospheric drum & bass),$inmulti(%__saved_genre%,atmospheric drum and bass)),
-        $setmulti(genre,%genre%; Atmospheric Drum & Bass))
     
     $if($inmulti(%__saved_genre%,jungle),
         $setmulti(genre,%genre%; Jungle))
+
+    $if($or($inmulti(%__saved_genre%,atmospheric drum & bass),$inmulti(%__saved_genre%,atmospheric drum and bass),$inmulti(%__saved_genre%,ambient),$inmulti(%__saved_genre%,ambient house),$inmulti(%__saved_genre%,ambient trance),$inmulti(%__saved_genre%,ambient techno)),
+        $setmulti(genre,%genre%; Atmospheric Drum & Bass)
+        $if($inmulti(%genre%,Jungle),
+            $set(__genres_without_jungle,)
+            $foreach(%genre%,
+                $if($eq($lower(%_loop_value%),jungle),,
+                    $setmulti(__genres_without_jungle,%__genres_without_jungle%; %_loop_value%)
+                )
+            )
+            $setmulti(genre,%__genres_without_jungle%)
+            $unset(__genres_without_jungle)
+        )
+    )
+
+    $if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmulti(%__saved_genre%,nu jazz),$inmulti(%__saved_genre%,nu-jazz),$inmulti(%__saved_genre%,neo-jazz)),
+        $setmulti(genre,%genre%; Jazzstep))
+
+    $if($or($inmulti(%__saved_genre%,liquid funk),$inmulti(%__saved_genre%,liquid drum and bass),$inmulti(%__saved_genre%,liquid drum & bass),$inmulti(%__saved_genre%,liquid dnb),$inmulti(%__saved_genre%,funk),$inmulti(%__saved_genre%,soul),$inmulti(%__saved_genre%,neo-soul),$inmulti(%__saved_genre%,nu-soul),$inmulti(%__saved_genre%,nu soul)),
+        $setmulti(genre,%genre%; Liquid Funk)
+        $if($inmulti(%genre%,Jungle),
+            $set(__genres_without_jungle,)
+            $foreach(%genre%,
+                $if($eq($lower(%_loop_value%),jungle),,
+                    $setmulti(__genres_without_jungle,%__genres_without_jungle%; %_loop_value%)
+                )
+            )
+            $setmulti(genre,%__genres_without_jungle%)
+            $unset(__genres_without_jungle)
+        )
+    )
 )
 
 # ELECTRONIC + EDM GENRES
@@ -640,7 +668,7 @@ $if($or($inmulti(%__saved_genre%,j pop),$inmulti(%__saved_genre%,j-pop),$inmulti
 
 
 # R&B GENRES
-$if($or($inmulti(%__saved_genre%,r&b),$inmulti(%__saved_genre%,alternative r&b)),$inmulti(%__saved_genre%,contemporary r&b)),
+$if($or($inmulti(%__saved_genre%,r&b),$inmulti(%__saved_genre%,alternative r&b),$inmulti(%__saved_genre%,contemporary r&b)),
     $setmulti(genre,%genre%; R&B)
     
     $if($inmulti(%__saved_genre%,alternative r&b),
