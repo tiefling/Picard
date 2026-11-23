@@ -513,7 +513,7 @@ $if($or($inmulti(%__saved_genre%,singer songwriter),$inmulti(%__saved_genre%,sin
 
 
 # HIP HOP GENRES
-$if($or($inmulti(%__saved_genre%,hip hop),$inmulti(%__saved_genre%,alternative hip hop),$inmulti(%__saved_genre%,boom bap),$inmulti(%__saved_genre%,comedy hip hop),$inmulti(%__saved_genre%,east coast hip hop),$inmulti(%__saved_genre%,experimental hip hop),$inmulti(%__saved_genre%,hardcore hip hop),$inmulti(%__saved_genre%,jazz rap),$inmulti(%__saved_genre%,west coast hip hop),$inmulti(%__saved_genre%,new jack swing),$inmulti(%__saved_genre%,pop rap),$inmulti(%__saved_genre%,rap),$inmulti(%__saved_genre%,turntablism),$inmulti(%__saved_genre%,g-funk),$inmulti(%__saved_genre%,gangsta rap),$inmulti(%__saved_genre%,gangster rap),$inmulti(%__saved_genre%,conscious hip hop),$inmulti(%__saved_genre%,political hip hop)),
+$if($or($inmulti(%__saved_genre%,hip hop),$inmulti(%__saved_genre%,alternative hip hop),$inmulti(%__saved_genre%,boom bap),$inmulti(%__saved_genre%,comedy hip hop),$inmulti(%__saved_genre%,east coast hip hop),$inmulti(%__saved_genre%,experimental hip hop),$inmulti(%__saved_genre%,hardcore hip hop),$inmulti(%__saved_genre%,jazz rap),$inmulti(%__saved_genre%,west coast hip hop),$inmulti(%__saved_genre%,new jack swing),$inmulti(%__saved_genre%,pop rap),$inmulti(%__saved_genre%,rap),$inmulti(%__saved_genre%,turntablism),$inmulti(%__saved_genre%,g-funk),$inmulti(%__saved_genre%,gangsta rap),$inmulti(%__saved_genre%,gangsta rap),$inmulti(%__saved_genre%,gangster rap),$inmulti(%__saved_genre%,conscious hip hop),$inmulti(%__saved_genre%,political hip hop)),
     $setmulti(genre,%genre%; Hip Hop)
 
     $if($or($inmulti(%__saved_genre%,alternative hip hop),$inmulti(%__saved_genre%,boom bap)),
