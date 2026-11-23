@@ -906,11 +906,24 @@ $if($or($inmulti(%__saved_genre%,metal),$inmulti(%__saved_genre%,glam metal),$in
 )
 
 # WORLD GENRES
-$if($or($inmulti(%__saved_genre%,world),$inmulti(%__saved_genre%,africa),$inmulti(%__saved_genre%,african),$inmulti(%__saved_genre%,armenia),$inmulti(%__saved_genre%,armenian),$inmulti(%__saved_genre%,brazil),$inmulti(%__saved_genre%,brazilian),$inmulti(%__saved_genre%,oceania),$inmulti(%__saved_genre%,polka)),
+$if($or($inmulti(%__saved_genre%,world),$inmulti(%__saved_genre%,africa),$inmulti(%__saved_genre%,african),$inmulti(%__saved_genre%,armenia),$inmulti(%__saved_genre%,armenian),$inmulti(%__saved_genre%,brazil),$inmulti(%__saved_genre%,brazilian),$inmulti(%__saved_genre%,oceania),$inmulti(%__saved_genre%,polka),$inmulti(%__saved_genre%,asia),$inmulti(%__saved_genre%,asian),$inmulti(%__saved_genre%,japanese),$inmulti(%__saved_genre%,japanese classical)),
     $setmulti(genre,%genre%; World)
 
     $if($or($inmulti(%__saved_genre%,africa),$inmulti(%__saved_genre%,african)),
         $setmulti(genre,%genre%; Africa))
+
+    $if($or($inmulti(%__saved_genre%,asia),$inmulti(%__saved_genre%,asian),$inmulti(%__saved_genre%,japanese),$inmulti(%__saved_genre%,japanese classical)),
+        $setmulti(genre,%genre%; Asia)
+
+        $if($or($inmulti(%__saved_genre%,japanese),$inmulti(%__saved_genre%,japanese classical)),
+            $setmulti(genre,%genre%; Japanese)
+
+            $if($inmulti(%__saved_genre%,japanese classical),
+                $setmulti(genre,%genre%; Japanese Classical)
+                $setmulti(genre,%genre%; Classical)
+            )
+        )
+    )
 
     $if($or($inmulti(%__saved_genre%,armenia),$inmulti(%__saved_genre%,armenian)),
         $setmulti(genre,%genre%; Armenian))
