@@ -613,8 +613,10 @@ $if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmu
         )
         $if($or($inmulti(%__saved_genre%,rock),$inmulti(%__saved_genre%,soft rock),$inmulti(%__saved_genre%,jazz rock)),
             $setmulti(genre,%genre%; Jazz Rock)
-        ),
-        $setmulti(genre,%genre%; Acid Jazz)
+        )
+        $if($or($inmulti(%__saved_genre%,soul),$inmulti(%__saved_genre%,soul jazz),$inmulti(%__saved_genre%,pop),$inmulti(%__saved_genre%,jazz pop),$inmulti(%__saved_genre%,rock),$inmulti(%__saved_genre%,soft rock),$inmulti(%__saved_genre%,jazz rock)),,
+            $setmulti(genre,%genre%; Acid Jazz)
+        )
     )
 )
 
