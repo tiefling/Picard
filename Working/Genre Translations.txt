@@ -580,7 +580,7 @@ $if($or($inmulti(%__saved_genre%,jazz),$inmulti(%__saved_genre%,acid jazz),$inmu
         $setmulti(genre,%genre%; World)
     )
 
-    $if($or($inmulti(%__saved_genre%,latin jazz), $inmulti(%__saved_genre%,bossa nova)),
+    $if($or($inmulti(%__saved_genre%,latin jazz),$inmulti(%__saved_genre%,bossa nova)),
         $setmulti(genre,%genre%; Latin Jazz))
     
     $if($inmulti(%__saved_genre%,avant-garde jazz),
