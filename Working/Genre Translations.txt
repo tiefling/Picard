@@ -955,13 +955,8 @@ $if($inmulti(%__saved_genre%,indie),
 $if($inmulti(%__saved_genre%,new wave),
     $setmulti(genre,%genre%; New Wave))
 
-$if($inmulti(%__saved_genre%,rap rock),
-    $setmulti(genre,%genre%; Rock)
-    $setmulti(genre,%genre%; Alternative Rock)
-    $setmulti(genre,%genre%; Pop Rap)
-)
-
 # METAL GENRES
+# If NOT Metal evaluate rap rock - Ignore for metal and force Rap Metal instead
 $if($or($inmulti(%__saved_genre%,metal),$inmulti(%__saved_genre%,glam metal),$inmulti(%__saved_genre%,progressive metal),$inmulti(%__saved_genre%,heavy metal),$inmulti(%__saved_genre%,funk metal),$inmulti(%__saved_genre%,alternative metal),$inmulti(%__saved_genre%,alt metal),$inmulti(%__saved_genre%,alt-metal),$inmulti(%__saved_genre%,rap metal),$inmulti(%__saved_genre%,pop metal),$inmulti(%__saved_genre%,industrial metal),$inmulti(%__saved_genre%,industrial rock)),
     $setmulti(genre,%genre%; Metal)
 
@@ -980,8 +975,16 @@ $if($or($inmulti(%__saved_genre%,metal),$inmulti(%__saved_genre%,glam metal),$in
     $if($or($inmulti(%__saved_genre%,alternative metal),$inmulti(%__saved_genre%,alt metal),$inmulti(%__saved_genre%,alt-metal),$inmulti(%__saved_genre%,rap metal)),
         $setmulti(genre,%genre%; Alternative Metal)
 
-        $if($inmulti(%__saved_genre%,rap metal),
-            $setmulti(genre,%genre%; Rap Metal)))
+        $if($or($inmulti(%__saved_genre%,rap metal),$inmulti(%__saved_genre%,rap rock)),
+            $setmulti(genre,%genre%; Rap Metal)
+        )
+    ),
+
+    $if($inmulti(%__saved_genre%,rap rock),
+        $setmulti(genre,%genre%; Rock)
+        $setmulti(genre,%genre%; Alternative Rock)
+        $setmulti(genre,%genre%; Pop Rap)
+    )
 )
 
 # WORLD GENRES
@@ -1164,6 +1167,9 @@ $if($and($inmulti(%genre%,Pop),$inmulti(%genre%,Soul)),
 
 $if($and($inmulti(%genre%,Pop),$inmulti(%genre%,Hip Hop)),
     $setmulti(genre,%genre%; Pop Rap))
+
+$if($and($inmulti(%genre%,Metal),$inmulti(%genre%,Hip Hop)),
+    $setmulti(genre,%genre%; Rap Metal))
 
 $if($and($inmulti(%genre%,Reggae),$inmulti(%genre%,Pop)),
     $setmulti(genre,%genre%; Reggae-Pop))
