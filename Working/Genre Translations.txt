@@ -497,11 +497,8 @@ $if($or($inmulti(%__saved_genre%,synth funk),$inmulti(%__saved_genre%,funktronic
 
 
 # FOLK GENRES
-$if($or($inmulti(%__saved_genre%,anti-folk),$inmulti(%__saved_genre%,chamber folk),$inmulti(%__saved_genre%,contemporary folk),$inmulti(%__saved_genre%,folk),$inmulti(%__saved_genre%,indie folk),$inmulti(%__saved_genre%,progressive folk),$inmulti(%__saved_genre%,psychedelic folk),$inmulti(%__saved_genre%,stomp and holler)),
+$if($or($inmulti(%__saved_genre%,chamber folk),$inmulti(%__saved_genre%,contemporary folk),$inmulti(%__saved_genre%,folk),$inmulti(%__saved_genre%,indie folk),$inmulti(%__saved_genre%,progressive folk),$inmulti(%__saved_genre%,psychedelic folk),$inmulti(%__saved_genre%,stomp and holler)),
     $setmulti(genre,%genre%; Folk)
-
-    $if($inmulti(%__saved_genre%,anti-folk),
-        $setmulti(genre,%genre%; Anti-Folk))
 
     $if($inmulti(%__saved_genre%,chamber folk),
         $setmulti(genre,%genre%; Chamber Folk))
@@ -660,17 +657,14 @@ $if($or($inmulti(%__saved_genre%,neo-jazz),$inmulti(%__saved_genre%,nu jazz),$in
 
 
 # POP GENRES
-$if($or($inmulti(%__saved_genre%,alternative pop),$inmulti(%__saved_genre%,art pop),$inmulti(%__saved_genre%,avant-garde pop),$inmulti(%__saved_genre%,avant-pop),$inmulti(%__saved_genre%,baroque pop),$inmulti(%__saved_genre%,bedroom pop),$inmulti(%__saved_genre%,bubblegum pop),$inmulti(%__saved_genre%,chamber pop),$inmulti(%__saved_genre%,dance pop),$inmulti(%__saved_genre%,dance-pop),$inmulti(%__saved_genre%,dark pop),$inmulti(%__saved_genre%,dream pop),$inmulti(%__saved_genre%,electropop),$inmulti(%__saved_genre%,euro pop),$inmulti(%__saved_genre%,euro-pop),$inmulti(%__saved_genre%,europop),$inmulti(%__saved_genre%,folk pop),$inmulti(%__saved_genre%,freestyle),$inmulti(%__saved_genre%,glitch pop),$inmulti(%__saved_genre%,indie pop),$inmulti(%__saved_genre%,jazz pop),$inmulti(%__saved_genre%,la pop),$inmulti(%__saved_genre%,latin pop),$inmulti(%__saved_genre%,new romantic),$inmulti(%__saved_genre%,noise pop),$inmulti(%__saved_genre%,pop),$inmulti(%__saved_genre%,progressive pop),$inmulti(%__saved_genre%,psychedelic pop),$inmulti(%__saved_genre%,retro pop),$inmulti(%__saved_genre%,shiver pop),$inmulti(%__saved_genre%,sophisti-pop),$inmulti(%__saved_genre%,synth pop),$inmulti(%__saved_genre%,synth-pop),$inmulti(%__saved_genre%,synthpop),$inmulti(%__saved_genre%,teen pop)),
+$if($or($inmulti(%__saved_genre%,alternative pop),$inmulti(%__saved_genre%,art pop),$inmulti(%__saved_genre%,avant-garde pop),$inmulti(%__saved_genre%,avant-pop),$inmulti(%__saved_genre%,baroque pop),$inmulti(%__saved_genre%,bedroom pop),$inmulti(%__saved_genre%,bubblegum pop),$inmulti(%__saved_genre%,chamber pop),$inmulti(%__saved_genre%,dance pop),$inmulti(%__saved_genre%,dance-pop),$inmulti(%__saved_genre%,dark pop),$inmulti(%__saved_genre%,dream pop),$inmulti(%__saved_genre%,electropop),$inmulti(%__saved_genre%,euro pop),$inmulti(%__saved_genre%,euro-pop),$inmulti(%__saved_genre%,europop),$inmulti(%__saved_genre%,folk pop),$inmulti(%__saved_genre%,freestyle),$inmulti(%__saved_genre%,glitch pop),$inmulti(%__saved_genre%,indie pop),$inmulti(%__saved_genre%,jazz pop),$inmulti(%__saved_genre%,la pop),$inmulti(%__saved_genre%,latin pop),$inmulti(%__saved_genre%,new romantic),$inmulti(%__saved_genre%,pop),$inmulti(%__saved_genre%,progressive pop),$inmulti(%__saved_genre%,psychedelic pop),$inmulti(%__saved_genre%,retro pop),$inmulti(%__saved_genre%,shiver pop),$inmulti(%__saved_genre%,sophisti-pop),$inmulti(%__saved_genre%,synth pop),$inmulti(%__saved_genre%,synth-pop),$inmulti(%__saved_genre%,synthpop),$inmulti(%__saved_genre%,teen pop)),
     $setmulti(genre,%genre%; Pop)
 
-    $if($inmulti(%__saved_genre%,alternative pop),
+    $if($or($inmulti(%__saved_genre%,alternative pop),$inmulti(%__saved_genre%,avant-garde pop),$inmulti(%__saved_genre%,avant-pop)),
         $setmulti(genre,%genre%; Alternative Pop))
         
-    $if($inmulti(%__saved_genre%,art pop),
+    $if($or($inmulti(%__saved_genre%,art pop),$inmulti(%__saved_genre%,avant-garde pop),$inmulti(%__saved_genre%,avant-pop)),
         $setmulti(genre,%genre%; Art Pop))
-
-    $if($or($inmulti(%__saved_genre%,avant-garde pop),$inmulti(%__saved_genre%,avant-pop)),
-        $setmulti(genre,%genre%; Avant-Pop))
 
     $if($inmulti(%__saved_genre%,baroque pop),
         $setmulti(genre,%genre%; Baroque Pop))
@@ -720,9 +714,6 @@ $if($or($inmulti(%__saved_genre%,alternative pop),$inmulti(%__saved_genre%,art p
 
     $if($inmulti(%__saved_genre%,new romantic),
         $setmulti(genre,%genre%; New Romantic))
-
-    $if($inmulti(%__saved_genre%,noise pop),
-        $setmulti(genre,%genre%; Noise Pop))
 
     $if($inmulti(%__saved_genre%,progressive pop),
         $setmulti(genre,%genre%; Progressive Pop))
@@ -960,13 +951,6 @@ $if($or($inmulti(%__saved_genre%,acid rock),$inmulti(%__saved_genre%,acoustic ro
 )
 
 # Add Adjacent Genres
-$if($or($inmulti(%__saved_genre%,emo),$inmulti(%__saved_genre%,emo pop)),
-    $setmulti(genre,%genre%; Emo)
-
-    $if($inmulti(%__saved_genre%,emo pop),
-        $setmulti(genre,%genre%; Emo Pop))
-)
-
 $if($inmulti(%__saved_genre%,indie),
     $setmulti(genre,%genre%; Indie))
 
@@ -1232,9 +1216,9 @@ $if($or($inmulti(%genre%,Hip Hop),$inmulti(%genre%,IDM),$inmulti(%genre%,Jazz),$
 # Report Unused / Unaccounted Genres not in Unwanted list
 $setmulti(__used_genre,$lower(%genre%))
 # Source genres mapped to a different output label
-$setmulti(__mapped_genre_sources,2010+ post digital era pop; boogie; slowcore; diva house; nu disco; nudisco; southern rock; nudisco; nu-disco; eurodisco; euro disco; euro-disco; electro disco; electro-disco; electrodisco; stomp and holler; northern soul; 2-step; synth funk; trap edm; alternative punk; dance-punk; dance-punk revival; rapcore; uk street soul; dark ambient; bubblegum pop; west coast swing; tribal house; acid trance; abstract hip hop; rap rock; alternative folk; underground hip hop; slacker rock; mainstream rock; afrobeat; worldbeat; post-dubstep; progressive metal; post-punk revival; dance-rock; acid; acid breaks; space rock revival; raga rock; acid-house; avant-garde pop; ambient pop; african; afro cuban jazz; armenia; atmospheric drum and bass; balearic trance; latin pop; bass house; bassline; berlin school; big band; big room house; boom bap; bossa nova; brazil; breakcore; breaks; bristol; broken beat; brostep; big-beat; garage rock revival; cello concerto; celt; chill; chill-out; chilled electronica; krautrock; math rock; postrock; contemporary jazz; crossover jazz; cuban jazz; dark wave; dancefloor drum and bass; dancefloor drum & bass; deep techno; dj electronica; dj mix; drum and bass; drum n bass; drumstep; dub techno; electro; electroacoustic; electronica; ethereal wave; euro pop; euro-pop; eurodance; euro-trance; eurotrance; experimental hip hop; festival progressive house; fidget house; film score; freestyle; french house; future house; garage; garage house; future garage; speed garage; gangster rap; glam; glitch; glitch hop; glitch hop edm; halftime; happy hardcore; hardcore hip hop; hardcore techno; hardstyle; j-pop; jangle pop; jangle rock; jazz funk; jazz rap; jungle; k-pop; leftfield; liquid drum and bass; liquid drum & bass; liquid dnb; lo fi; melodic trance; microhouse; minimal techno; minimal drum and bass; neurofunk; darkstep; mix; mixed; musical; musicals; political hip hop; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; neoclassical new age; gothic metal; industrial rock; nu-jazz; nu skool breaks; organic house; pop metal; post grunge; post-industrial; post punk; postminimalism; progressive breaks; psy-trance; punk; rap; rave; romantic classical; ragga; ragga jungle; roots reggae; song; symphonic prog; singer songwriter; sophisti-pop; synth pop; synthpop; teen pop; tech house; tech trance; trance 2.0; trip-hop; uk garage; vocal; christmas music; dance-pop; alt metal; alt-metal; power pop; aor; chillsynth; vocal house; vocal jazz; vocal trance; purple sound; uk funky; funky house; wonky)
+$setmulti(__mapped_genre_sources,2010+ post digital era pop; avant-pop; boogie; slowcore; diva house; nu disco; nudisco; southern rock; nudisco; nu-disco; eurodisco; euro disco; euro-disco; electro disco; electro-disco; electrodisco; stomp and holler; northern soul; 2-step; synth funk; trap edm; alternative punk; dance-punk; dance-punk revival; rapcore; uk street soul; dark ambient; bubblegum pop; west coast swing; tribal house; acid trance; abstract hip hop; rap rock; alternative folk; underground hip hop; slacker rock; mainstream rock; afrobeat; worldbeat; post-dubstep; progressive metal; post-punk revival; dance-rock; acid; acid breaks; space rock revival; raga rock; acid-house; avant-garde pop; ambient pop; african; afro cuban jazz; armenia; atmospheric drum and bass; balearic trance; latin pop; bass house; bassline; berlin school; big band; big room house; boom bap; bossa nova; brazil; breakcore; breaks; bristol; broken beat; brostep; big-beat; garage rock revival; cello concerto; celt; chill; chill-out; chilled electronica; krautrock; math rock; postrock; contemporary jazz; crossover jazz; cuban jazz; dark wave; dancefloor drum and bass; dancefloor drum & bass; deep techno; dj electronica; dj mix; drum and bass; drum n bass; drumstep; dub techno; electro; electroacoustic; electronica; ethereal wave; euro pop; euro-pop; eurodance; euro-trance; eurotrance; experimental hip hop; festival progressive house; fidget house; film score; freestyle; french house; future house; garage; garage house; future garage; speed garage; gangster rap; glam; glitch; glitch hop; glitch hop edm; halftime; happy hardcore; hardcore hip hop; hardcore techno; hardstyle; j-pop; jangle pop; jangle rock; jazz funk; jazz rap; jungle; k-pop; leftfield; liquid drum and bass; liquid drum & bass; liquid dnb; lo fi; melodic trance; microhouse; minimal techno; minimal drum and bass; neurofunk; darkstep; mix; mixed; musical; musicals; political hip hop; neo progressive rock; neo psychedelia; neo soul; neo space rock; neo-jazz; neo-space rock; neoclassical; neoclassical new age; gothic metal; industrial rock; nu-jazz; nu skool breaks; organic house; pop metal; post grunge; post-industrial; post punk; postminimalism; progressive breaks; psy-trance; punk; rap; rave; romantic classical; ragga; ragga jungle; roots reggae; song; symphonic prog; singer songwriter; sophisti-pop; synth pop; synthpop; teen pop; tech house; tech trance; trance 2.0; trip-hop; uk garage; vocal; christmas music; dance-pop; alt metal; alt-metal; power pop; aor; chillsynth; vocal house; vocal jazz; vocal trance; purple sound; uk funky; funky house; wonky)
 # Source genres ignored
-$setmulti(__ignored_genre_sources,non-music; plunderphonics; hi-nrg; new rave; lam band; livetronica; stoner rock; brill building; instrumental rock; bluegrass; cinematic classical; club; dance; dancehall; easy listening; edm; enka; experimental electronic; electroclash; hip house; neo-classical; instrumental; jazz fusion; melodic dubstep; moombahton; moombahcore; music hall; progressive; psychedelic; sambass; trancestep; whale song; 1–4 wochen; alternative; english; laut.de; ph_temp_checken; 5+ wochen; live; offizielle charts)
+$setmulti(__ignored_genre_sources,non-music; anti-folk; plunderphonics; hi-nrg; noise pop; emo; emo pop; new rave; lam band; livetronica; stoner rock; brill building; instrumental rock; bluegrass; cinematic classical; club; dance; dancehall; easy listening; edm; enka; experimental electronic; electroclash; hip house; neo-classical; instrumental; jazz fusion; melodic dubstep; moombahton; moombahcore; music hall; progressive; psychedelic; sambass; trancestep; whale song; 1–4 wochen; alternative; english; laut.de; ph_temp_checken; 5+ wochen; live; offizielle charts)
 $set(__unused_genre,)
 $foreach(%__saved_genre%,
     $if($or($inmulti(%__used_genre%,%_loop_value%),$inmulti(%__mapped_genre_sources%,%_loop_value%),$inmulti(%__ignored_genre_sources%,%_loop_value%)),,
