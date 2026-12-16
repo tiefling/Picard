@@ -19,7 +19,9 @@ Serento, although they can be used for other purposes as well.
 
 **Serento:** https://app.serento.com
 
-**Community:** https://community.serento.app
+**MusicBrainz Picard:** https://picard.musicbrainz.org
+
+**Serento Community:** https://community.serento.app
 
 # Scripts
 
