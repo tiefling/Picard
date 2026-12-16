@@ -63,10 +63,17 @@ This script removes a genre from the existing genre tag, so you can remove a gen
 This script removes any genres that are not in the Genre Translations from the existing genre tag (NOT Exhaustive - WIP).
 
 
-## Singles
-The 2 scripts in the Singles folder are designed to help with tagging singles, where the album title is often the same as the track title.
+## Release Types
+The scripts in this folder are designed to help with creating custom releases where there is no official release available, or where you want to create a custom release for your own purposes.
 
-These combine elements of various other scripts to simplify the operations involved and may need customisation for your use cases.
+### Init Single
+This script is designed to create a single release from a single track, setting the album title, artist, and other relevant metadata.
+
+### Init 12inch
+This script is designed to create a 12inch release from a few tracks, setting the album title, artist, and other relevant metadata.
+
+### Init Compilation
+This script is designed to create a compilation release from multiple tracks, setting the album title, artist, and other relevant metadata.
 
 
 ## Classical Works
