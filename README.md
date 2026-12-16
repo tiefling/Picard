@@ -23,7 +23,28 @@ Serento, although they can be used for other purposes as well.
 
 # Scripts
 
-## Genre Translations
+## Clean and Prep Scripts
+These scripts are designed to clean up and prepare your music files for tagging.
+
+### Ensure Sorts
+These scripts add Sort tags, based on existing tags, based on sort fields for bands or people.
+
+### Remove Noise
+This script removes common garbage tags for consistency.
+
+### Only Genre
+This script unsets any changes to all tags except for genre, so you can do a pure genre update pass. It is NOT exhaustive so take care with it if it needs adding to!
+
+### Only Album
+This script unsets any changes to all tags except for album related data, so you can do a pure album update pass. It is NOT exhaustive so take care with it if it needs adding to!
+
+This is useful when you use one pass to set data for tracks that are available via scanning on compilations, for example, and then pass other data through an album.
+
+
+## Genre Scripts
+These scripts are designed to help you set genres and subgenres nicely.
+
+### Genre Translations
 This script will set genres and subgenres in a way that better suits the Serento taxonomy.
 
 This is focussed on my own needs so is probably not perfect for everyone, but it is a good starting point for you to create your own genre translations.
@@ -32,30 +53,21 @@ Genres are grouped in parent / child and fusion relationships throughout the scr
 
 A list of deliberately ignored and another for renamed genres is at the end. Any genres not covered by the script are written out to a **Comment [unused_genres]** tag so that you can adapt your own version of the script to handle that genre specifically.
 
-## Ensure Sorts
-These scripts add Sort tags, based on existing tags, based on sort fields for bands or people.
-
-## Remove Noise
-This script removes common garbage tags for consistency.
-
-## Only Genre
-This script unsets any changes to all tags except for genre, so you can do a pure genre update pass. It is NOT exhaustive so take care with it if it needs adding to!
-
-## Only Album
-This script unsets any changes to all tags except for album related data, so you can do a pure album update pass. It is NOT exhaustive so take care with it if it needs adding to!
-
-This is useful when you use one pass to set data for tracks that are available via scanning on compilations, for example, and then pass other data through an album.
-
-## Append Genre
+### Append Genre
 This script appends a genre to the existing genre tag, so you can add a new genre to the existing genre tag without overwriting it.
 
-## Strip Genre
+### Strip Genre
 This script removes a genre from the existing genre tag, so you can remove a genre from the existing genre tag without overwriting it.
+
+### Strip Dead Genres
+This script removes any genres that are not in the Genre Translations from the existing genre tag (NOT Exhaustive - WIP).
+
 
 ## Singles
 The 2 scripts in the Singles folder are designed to help with tagging singles, where the album title is often the same as the track title.
 
 These combine elements of various other scripts to simplify the operations involved and may need customisation for your use cases.
+
 
 ## Classical Works
 This section of scripts contains scripts for handling classical works, including setting work titles, composers, and other relevant metadata.
