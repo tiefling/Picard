@@ -41,6 +41,11 @@ This script removes common garbage tags for consistency.
 ## Only Genre
 This script unsets any changes to all tags except for genre, so you can do a pure genre update pass. It is NOT exhaustive so take care with it if it needs adding to!
 
+## Only Album
+This script unsets any changes to all tags except for album related data, so you can do a pure album update pass. It is NOT exhaustive so take care with it if it needs adding to!
+
+This is useful when you use one pass to set data for tracks that are available via scanning on compilations, for example, and then pass other data through an album.
+
 ## Append Genre
 This script appends a genre to the existing genre tag, so you can add a new genre to the existing genre tag without overwriting it.
 
