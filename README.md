@@ -52,6 +52,11 @@ This script appends a genre to the existing genre tag, so you can add a new genr
 ## Strip Genre
 This script removes a genre from the existing genre tag, so you can remove a genre from the existing genre tag without overwriting it.
 
+## Singles
+The 2 scripts in the Singles folder are designed to help with tagging singles, where the album title is often the same as the track title.
+
+These combine elements of various other scripts to simplify the operations involved and may need customisation for your use cases.
+
 ## Classical Works
 This section of scripts contains scripts for handling classical works, including setting work titles, composers, and other relevant metadata.
 
